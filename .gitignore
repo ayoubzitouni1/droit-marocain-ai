@@ -1,0 +1,18 @@
+# Secrets locaux — ne jamais versionner
+.env
+.venv/
+__pycache__/
+dist/
+
+# Clé locale de chiffrement de l'historique de l'app (navigateur)
+.app_state_secret
+
+# Fichiers personnels ou locaux, inutiles dans le dépôt
+.claude/
+backups/
+presentation/
+.env.*
+!.env.example
+kaggle.json
+# Journal de mesure contenant un chemin local du PC
+results/benchmarks/e2e_avant/summary.json

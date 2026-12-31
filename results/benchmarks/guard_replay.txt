@@ -1,0 +1,17 @@
+benchmarks\baseline\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit.jsonl q35: citation_hors_contexte -> None
+benchmarks\baseline\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit.jsonl q38: citation_hors_contexte -> None
+benchmarks\baseline\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit.jsonl q35: citation_hors_contexte -> None
+benchmarks\baseline\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit.jsonl q38: citation_hors_contexte -> None
+benchmarks\optimized\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q35: citation_hors_contexte -> None
+benchmarks\optimized\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q38: citation_hors_contexte -> None
+benchmarks\optimized\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q35: citation_hors_contexte -> None
+benchmarks\optimized\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q38: citation_hors_contexte -> None
+benchmarks\optimized_final\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q35: citation_hors_contexte -> None
+benchmarks\optimized_final\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q38: citation_hors_contexte -> None
+benchmarks\optimized_final\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q35: citation_hors_contexte -> None
+benchmarks\optimized_final\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q38: citation_hors_contexte -> None
+benchmarks\qu_gen_fautes\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q35: citation_hors_contexte -> None
+benchmarks\qu_gen_fautes\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q38: citation_hors_contexte -> None
+benchmarks\qu_gen_fautes\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl q39: citation_hors_contexte -> None
+benchmarks\qu_gen_multi\generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream.jsonl m04: citation_hors_contexte -> None
+16 décisions changées sur 934

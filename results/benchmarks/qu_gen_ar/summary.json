@@ -1,0 +1,286 @@
+{
+ "label": "qu_gen_ar",
+ "env": {},
+ "generation": {
+  "generation__groq_openai_gpt-oss-120b__stream": {
+   "generator": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "runs": 1,
+   "n_par_execution": [
+    11
+   ],
+   "qualite": {
+    "citation_precision": {
+     "mean": 0.939,
+     "min": 0.939,
+     "max": 0.939
+    },
+    "citation_precision_elargie": {
+     "mean": 0.939,
+     "min": 0.939,
+     "max": 0.939
+    },
+    "citation_recall": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "refus_correct": null,
+    "refus_a_tort": {
+     "mean": 0,
+     "min": 0,
+     "max": 0
+    },
+    "recall@5_contexte": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "latence_s": {
+    "recherche": {
+     "n": 11,
+     "mean": 0.25136363636363634,
+     "p50": 0.236,
+     "p95": 0.318,
+     "max": 0.324
+    },
+    "reranker": {
+     "n": 11,
+     "mean": 0.22611818181818183,
+     "p50": 0.2112,
+     "p95": 0.29300000000000004,
+     "max": 0.2987
+    },
+    "generation": {
+     "n": 11,
+     "mean": 30.950363636363637,
+     "p50": 0.897,
+     "p95": 155.2185,
+     "max": 299.346
+    },
+    "generation_hors_attentes_quota": {
+     "n": 6,
+     "mean": 0.715,
+     "p50": 0.706,
+     "p95": 0.87175,
+     "max": 0.897
+    },
+    "total": {
+     "n": 11,
+     "mean": 31.201636363636364,
+     "p50": 1.112,
+     "p95": 155.53,
+     "max": 299.658
+    },
+    "premier_fragment": {
+     "n": 11,
+     "mean": 30.694727272727274,
+     "p50": 0.545,
+     "p95": 154.9825,
+     "max": 299.178
+    },
+    "premier_fragment_depuis_question": {
+     "n": 6,
+     "mean": 0.6823333333333333,
+     "p50": 0.6849999999999999,
+     "p95": 0.7515000000000001,
+     "max": 0.761
+    }
+   },
+   "jetons": {
+    "prompt_tokens": {
+     "n": 11,
+     "mean": 1186.7272727272727,
+     "p50": 1201.0,
+     "p95": 1255.5,
+     "max": 1276
+    },
+    "completion_tokens": {
+     "n": 11,
+     "mean": 179.27272727272728,
+     "p50": 175.0,
+     "p95": 251.0,
+     "max": 265
+    },
+    "reasoning_tokens": {
+     "n": 11,
+     "mean": 52.90909090909091,
+     "p50": 49.0,
+     "p95": 102.0,
+     "max": 119
+    }
+   },
+   "serveur": {
+    "server_total_s": {
+     "n": 11,
+     "mean": 0.450801118,
+     "p50": 0.461791056,
+     "p95": 0.6277151365,
+     "max": 0.646317152
+    },
+    "queue_s": {
+     "n": 11,
+     "mean": 0.18058121981818182,
+     "p50": 0.198162409,
+     "p95": 0.232737886,
+     "max": 0.233187106
+    }
+   },
+   "jetons_par_s": {
+    "n": 6,
+    "mean": 243.51074871598135,
+    "p50": 257.4372829147899,
+    "p95": 313.0757956448911,
+    "max": 319.44444444444446
+   },
+   "nouveaux_essais_quota": 9,
+   "longueur_reponse_car": {
+    "n": 11,
+    "mean": 422.27272727272725,
+    "p50": 386.0,
+    "p95": 714.5,
+    "max": 715
+   }
+  },
+  "generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream": {
+   "generator": [
+    "local:Qwen/Qwen2.5-7B-Instruct:4bit"
+   ],
+   "runs": 1,
+   "n_par_execution": [
+    48
+   ],
+   "qualite": {
+    "citation_precision": {
+     "mean": 0.968,
+     "min": 0.968,
+     "max": 0.968
+    },
+    "citation_precision_elargie": {
+     "mean": 0.968,
+     "min": 0.968,
+     "max": 0.968
+    },
+    "citation_recall": {
+     "mean": 0.952,
+     "min": 0.952,
+     "max": 0.952
+    },
+    "refus_correct": {
+     "mean": 1,
+     "min": 1,
+     "max": 1
+    },
+    "refus_a_tort": {
+     "mean": 0.225,
+     "min": 0.225,
+     "max": 0.225
+    },
+    "recall@5_contexte": {
+     "mean": 0.938,
+     "min": 0.938,
+     "max": 0.938
+    }
+   },
+   "latence_s": {
+    "recherche": {
+     "n": 48,
+     "mean": 0.2998958333333333,
+     "p50": 0.291,
+     "p95": 0.3533,
+     "max": 0.629
+    },
+    "reranker": {
+     "n": 48,
+     "mean": 0.2731145833333333,
+     "p50": 0.2661,
+     "p95": 0.32900999999999997,
+     "max": 0.5559
+    },
+    "generation": {
+     "n": 48,
+     "mean": 5.2751874999999995,
+     "p50": 3.695,
+     "p95": 12.796749999999996,
+     "max": 20.639
+    },
+    "generation_hors_attentes_quota": {
+     "n": 48,
+     "mean": 5.2751874999999995,
+     "p50": 3.695,
+     "p95": 12.796749999999996,
+     "max": 20.639
+    },
+    "total": {
+     "n": 48,
+     "mean": 5.574979166666667,
+     "p50": 3.9935,
+     "p95": 13.059199999999997,
+     "max": 21.268
+    },
+    "premier_fragment": {
+     "n": 48,
+     "mean": 1.4672083333333332,
+     "p50": 1.3895,
+     "p95": 2.00115,
+     "max": 3.531
+    },
+    "premier_fragment_depuis_question": {
+     "n": 48,
+     "mean": 1.7671041666666667,
+     "p50": 1.6734999999999998,
+     "p95": 2.3096,
+     "max": 3.758
+    }
+   },
+   "jetons": {
+    "prompt_tokens": {
+     "n": 48,
+     "mean": 1289.9375,
+     "p50": 1277.0,
+     "p95": 1666.1499999999999,
+     "max": 1831
+    },
+    "completion_tokens": {
+     "n": 48,
+     "mean": 55.895833333333336,
+     "p50": 32.5,
+     "p95": 158.74999999999994,
+     "max": 270
+    },
+    "reasoning_tokens": {
+     "n": 48,
+     "mean": 0,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0
+    }
+   },
+   "serveur": {
+    "server_total_s": {
+     "n": 0
+    },
+    "queue_s": {
+     "n": 0
+    }
+   },
+   "jetons_par_s": {
+    "n": 48,
+    "mean": 9.819450475532781,
+    "p50": 9.468342199099332,
+    "p95": 12.396380998632948,
+    "max": 13.186029935851748
+   },
+   "nouveaux_essais_quota": 0,
+   "longueur_reponse_car": {
+    "n": 48,
+    "mean": 181.95833333333334,
+    "p50": 113.0,
+    "p95": 480.24999999999983,
+    "max": 826
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+dense                R@1=0.775 R@5=0.988 R@10=0.988 MRR=0.888  (3s)
+bm25                 R@1=0.537 R@5=0.838 R@10=0.887 MRR=0.672  (0s)
+dense+bm25           R@1=0.650 R@5=0.912 R@10=0.938 MRR=0.786  (3s)
+dense+bm25+rerank    R@1=0.825 R@5=0.938 R@10=0.963 MRR=0.899  (869s)
+-> results\retrieval.md
+exit=0

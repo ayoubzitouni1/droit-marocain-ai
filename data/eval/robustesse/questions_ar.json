@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "source": "data/eval/questions.json",
+  "outil": "tools/make_robustness_sets.py",
+  "graine": 42,
+  "langue": "ar"
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "source": "q01",
+   "type": "semantique",
+   "categorie": "contrat de travail",
+   "question": "ما هي المدة القصوى لفترة الاختبار بالنسبة لإطار تم تشغيله بعقد غير محدد المدة؟",
+   "question_source": "Combien de temps peut durer la période d'essai d'un cadre embauché en CDI ?",
+   "articles_attendus": [
+    14
+   ]
+  },
+  {
+   "id": "q02",
+   "source": "q02",
+   "type": "semantique",
+   "categorie": "contrat de travail",
+   "question": "في أي حالات يحق للمشغل اللجوء إلى عقد الشغل محدد المدة؟",
+   "question_source": "Dans quelles situations un employeur a-t-il le droit de recourir à un contrat à durée déterminée ?",
+   "articles_attendus": [
+    16
+   ]
+  },
+  {
+   "id": "q03",
+   "source": "q03",
+   "type": "semantique",
+   "categorie": "contrat de travail",
+   "question": "هل يمكن لمقاولة تفتح مؤسسة جديدة أن تشغل أجراء بعقد محدد المدة، وما هي المدة القصوى لذلك؟",
+   "question_source": "Une société qui ouvre un nouvel établissement peut-elle embaucher en CDD, et pour combien de temps au maximum ?",
+   "articles_attendus": [
+    17
+   ]
+  },
+  {
+   "id": "q04",
+   "source": "q04",
+   "type": "lexical",
+   "categorie": "contrat de travail",
+   "question": "عندما يبرم عقد الشغل كتابة، في كم نسخة يجب تحريره؟",
+   "question_source": "Lorsqu'un contrat de travail est conclu par écrit, en combien d'exemplaires doit-il être établi ?",
+   "articles_attendus": [
+    15
+   ]
+  },
+  {
+   "id": "q05",
+   "source": "q05",
+   "type": "semantique",
+   "categorie": "contrat de travail",
+   "question": "إذا أنهى المشغل عقدا محدد المدة قبل حلول أجله دون ارتكاب الأجير لخطأ جسيم، ماذا يجب عليه أن يؤدي له؟",
+   "question_source": "Si l'employeur met fin à un CDD avant son terme sans faute grave du salarié, que doit-il lui verser ?",
+   "articles_attendus": [
+    33
+   ]
+  },
+  {
+   "id": "q06",
+   "source": "q06",
+   "type": "lexical",
+   "categorie": "préavis",
+   "question": "هل يجوز أن ينص عقد الشغل على أجل للإخطار مدته خمسة أيام؟",
+   "question_source": "Une clause du contrat peut-elle prévoir un délai de préavis de cinq jours ?",
+   "articles_attendus": [
+    43
+   ]
+  },
+  {
+   "id": "q07",
+   "source": "q07",
+   "type": "semantique",
+   "categorie": "préavis",
+   "question": "ابتداء من أي يوم يسري أجل الإخطار؟",
+   "question_source": "À partir de quel jour le préavis commence-t-il à courir ?",
+   "articles_attendus": [
+    44
+   ]
+  },
+  {
+   "id": "q08",
+   "source": "q08",
+   "type": "multi",
+   "categorie": "préavis",
+   "question": "هل يحق للأجير خلال أجل الإخطار أن يتغيب للبحث عن شغل جديد، وكم عدد الساعات المسموح بها؟",
+   "question_source": "Pendant son préavis, un salarié peut-il s'absenter pour chercher un nouvel emploi, et combien d'heures ?",
+   "articles_attendus": [
+    48,
+    49
+   ]
+  },
+  {
+   "id": "q09",
+   "source": "q09",
+   "type": "semantique",
+   "categorie": "préavis",
+   "question": "ماذا يجب أن يؤدي الطرف الذي ينهي عقد الشغل غير محدد المدة دون احترام أجل الإخطار؟",
+   "question_source": "Que doit payer la partie qui rompt un CDI sans respecter le préavis ?",
+   "articles_attendus": [
+    51
+   ]
+  },
+  {
+   "id": "q10",
+   "source": "q10",
+   "type": "semantique",
+   "categorie": "préavis",
+   "question": "خلال فترة الاختبار، وبعد أكثر من أسبوع من الشغل، ما هو أجل الإخطار الواجب احترامه بالنسبة لأجير يتقاضى أجره شهريا؟",
+   "question_source": "Pendant la période d'essai, après plus d'une semaine de travail, quel préavis faut-il respecter pour un salarié payé au mois ?",
+   "articles_attendus": [
+    13
+   ]
+  },
+  {
+   "id": "q11",
+   "source": "q11",
+   "type": "lexical",
+   "categorie": "indemnité de licenciement",
+   "question": "بعد كم شهرا من الأقدمية يستحق الأجير المرتبط بعقد غير محدد المدة التعويض عن الفصل؟",
+   "question_source": "Après combien de mois d'ancienneté un salarié en CDI a-t-il droit à une indemnité de licenciement ?",
+   "articles_attendus": [
+    52
+   ]
+  },
+  {
+   "id": "q12",
+   "source": "q12",
+   "type": "lexical",
+   "categorie": "indemnité de licenciement",
+   "question": "كم ساعة من الأجر عن كل سنة أقدمية يحتسب التعويض عن الفصل لأجير له 12 سنة من الأقدمية؟",
+   "question_source": "Combien d'heures de salaire par année d'ancienneté compte l'indemnité de licenciement pour un salarié ayant 12 ans d'ancienneté ?",
+   "articles_attendus": [
+    53
+   ]
+  },
+  {
+   "id": "q13",
+   "source": "q13",
+   "type": "semantique",
+   "categorie": "indemnité de licenciement",
+   "question": "على أساس أجور أي فترة يتم احتساب التعويض عن الفصل؟",
+   "question_source": "Sur quelle période de salaires se base-t-on pour calculer l'indemnité de licenciement ?",
+   "articles_attendus": [
+    55
+   ]
+  },
+  {
+   "id": "q14",
+   "source": "q14",
+   "type": "semantique",
+   "categorie": "indemnité de licenciement",
+   "question": "هل يستحق مندوب الأجراء الذي تم فصله خلال مدة انتدابه تعويضا أعلى؟",
+   "question_source": "Un délégué du personnel licencié pendant son mandat touche-t-il une indemnité plus élevée ?",
+   "articles_attendus": [
+    58
+   ]
+  },
+  {
+   "id": "q15",
+   "source": "q15",
+   "type": "lexical",
+   "categorie": "indemnité de licenciement",
+   "question": "في حالة الفصل التعسفي، ما هو الحد الأقصى للتعويض عن الضرر الذي يمكن أن تحكم به المحكمة؟",
+   "question_source": "En cas de licenciement abusif, quel est le plafond des dommages-intérêts que peut fixer le tribunal ?",
+   "articles_attendus": [
+    41
+   ]
+  },
+  {
+   "id": "q16",
+   "source": "q16",
+   "type": "lexical",
+   "categorie": "indemnité de licenciement",
+   "question": "حسب المادة 39، ابتداء من كم يوما من التغيب غير المبرر يعتبر ذلك خطأ جسيما؟",
+   "question_source": "Selon l'article 39, à partir de combien de jours d'absence injustifiée y a-t-il faute grave ?",
+   "articles_attendus": [
+    39
+   ]
+  },
+  {
+   "id": "q17",
+   "source": "q17",
+   "type": "lexical",
+   "categorie": "durée légale du travail",
+   "question": "هل مدة الشغل العادية هي 44 ساعة في الأسبوع في النشاطات غير الفلاحية؟",
+   "question_source": "La durée normale du travail est-elle de 44 heures par semaine dans les activités non agricoles ?",
+   "articles_attendus": [
+    184
+   ]
+  },
+  {
+   "id": "q18",
+   "source": "q18",
+   "type": "semantique",
+   "categorie": "durée légale du travail",
+   "question": "بكم تزاد الساعة الإضافية التي تنجز على الساعة الحادية عشرة ليلا في مصنع؟",
+   "question_source": "De combien est majorée une heure supplémentaire faite à 23 heures dans une usine ?",
+   "articles_attendus": [
+    201
+   ]
+  },
+  {
+   "id": "q19",
+   "source": "q19",
+   "type": "semantique",
+   "categorie": "durée légale du travail",
+   "question": "ما هي الزيادة المطبقة على الساعات الإضافية المنجزة في يوم الراحة الأسبوعية؟",
+   "question_source": "Quelle majoration s'applique aux heures supplémentaires effectuées le jour de repos hebdomadaire ?",
+   "articles_attendus": [
+    201
+   ]
+  },
+  {
+   "id": "q20",
+   "source": "q20",
+   "type": "semantique",
+   "categorie": "durée légale du travail",
+   "question": "ما هي المدة الدنيا للراحة الأسبوعية؟",
+   "question_source": "Quelle est la durée minimale du repos hebdomadaire ?",
+   "articles_attendus": [
+    205
+   ]
+  },
+  {
+   "id": "q21",
+   "source": "q21",
+   "type": "semantique",
+   "categorie": "congés",
+   "question": "كم يوما من العطلة السنوية المؤدى عنها يكتسبها الأجير عن كل شهر؟",
+   "question_source": "Combien de jours de congé payé un salarié acquiert-il chaque mois ?",
+   "articles_attendus": [
+    231
+   ]
+  },
+  {
+   "id": "q22",
+   "source": "q22",
+   "type": "semantique",
+   "categorie": "congés",
+   "question": "هل يستحق أجير عمره 17 سنة عطلة سنوية أطول من الأجير الراشد؟",
+   "question_source": "Un salarié de 17 ans a-t-il droit à plus de congé annuel qu'un adulte ?",
+   "articles_attendus": [
+    231
+   ]
+  },
+  {
+   "id": "q23",
+   "source": "q23",
+   "type": "semantique",
+   "categorie": "congés",
+   "question": "هل تزداد مدة العطلة السنوية بحسب الأقدمية، وما هو حدها الأقصى؟",
+   "question_source": "Le congé annuel augmente-t-il avec l'ancienneté, et jusqu'à quel maximum ?",
+   "articles_attendus": [
+    232
+   ]
+  },
+  {
+   "id": "q24",
+   "source": "q24",
+   "type": "lexical",
+   "categorie": "congés",
+   "question": "ما هي مدة إجازة الولادة؟",
+   "question_source": "Quelle est la durée du congé de maternité ?",
+   "articles_attendus": [
+    152
+   ]
+  },
+  {
+   "id": "q25",
+   "source": "q25",
+   "type": "semantique",
+   "categorie": "congés",
+   "question": "كم يوما من الرخصة يحصل عليها الأب بمناسبة ولادة طفله؟",
+   "question_source": "Combien de jours de congé un père obtient-il à la naissance de son enfant ?",
+   "articles_attendus": [
+    269
+   ]
+  },
+  {
+   "id": "q26",
+   "source": "q26",
+   "type": "semantique",
+   "categorie": "congés",
+   "question": "كم يوما من التغيب يحق للأجير بمناسبة زواجه؟",
+   "question_source": "Combien de jours d'absence un salarié peut-il prendre pour son propre mariage ?",
+   "articles_attendus": [
+    274
+   ]
+  },
+  {
+   "id": "q27",
+   "source": "q27",
+   "type": "semantique",
+   "categorie": "travail des mineurs",
+   "question": "ابتداء من أي سن يمكن تشغيل الأحداث؟",
+   "question_source": "À partir de quel âge peut-on employer un enfant ?",
+   "articles_attendus": [
+    143
+   ]
+  },
+  {
+   "id": "q28",
+   "source": "q28",
+   "type": "semantique",
+   "categorie": "travail des mineurs",
+   "question": "هل يمكن لحدث عمره 15 سنة أن يشتغل ليلا في محل تجاري، وما هي الساعات التي تعتبر شغلا ليليا؟",
+   "question_source": "Un adolescent de 15 ans peut-il travailler la nuit dans un commerce, et quelles heures sont considérées comme de nuit ?",
+   "articles_attendus": [
+    172
+   ]
+  },
+  {
+   "id": "q29",
+   "source": "q29",
+   "type": "lexical",
+   "categorie": "travail des mineurs",
+   "question": "هل يجوز تشغيل الأحداث دون 18 سنة في المناجم أو المقالع؟",
+   "question_source": "Peut-on employer des mineurs de moins de 18 ans dans les mines ou les carrières ?",
+   "articles_attendus": [
+    179
+   ]
+  },
+  {
+   "id": "q30",
+   "source": "q30",
+   "type": "semantique",
+   "categorie": "travail des mineurs",
+   "question": "ما الذي يلزم لكي يشارك طفل عمره 12 سنة كممثل في عرض عمومي؟",
+   "question_source": "Que faut-il pour qu'un enfant de 12 ans joue comme comédien dans un spectacle public ?",
+   "articles_attendus": [
+    145
+   ]
+  },
+  {
+   "id": "q31",
+   "source": "q31",
+   "type": "multi",
+   "categorie": "syndicats",
+   "question": "ما هي الإجراءات الواجب القيام بها لتأسيس نقابة مهنية؟",
+   "question_source": "Quelles démarches faut-il accomplir pour constituer un syndicat professionnel ?",
+   "articles_attendus": [
+    414,
+    415
+   ]
+  },
+  {
+   "id": "q32",
+   "source": "q32",
+   "type": "lexical",
+   "categorie": "syndicats",
+   "question": "ما هي نسبة المندوبين المنتخبين اللازمة لكي تكون النقابة هي الأكثر تمثيلا على الصعيد الوطني؟",
+   "question_source": "Quel pourcentage de délégués élus faut-il pour être le syndicat le plus représentatif au niveau national ?",
+   "articles_attendus": [
+    425
+   ]
+  },
+  {
+   "id": "q33",
+   "source": "q33",
+   "type": "semantique",
+   "categorie": "syndicats",
+   "question": "من يمكنه أن يسير نقابة؟ وهل يشترط أن يكون من جنسية مغربية؟",
+   "question_source": "Qui peut diriger un syndicat ? Faut-il être de nationalité marocaine ?",
+   "articles_attendus": [
+    416
+   ]
+  },
+  {
+   "id": "q34",
+   "source": "q34",
+   "type": "semantique",
+   "categorie": "syndicats",
+   "question": "ابتداء من كم أجيرا يجب على المقاولة تنظيم انتخاب مندوبي الأجراء؟",
+   "question_source": "À partir de combien de salariés une entreprise doit-elle organiser l'élection de délégués du personnel ?",
+   "articles_attendus": [
+    430
+   ]
+  },
+  {
+   "id": "q35",
+   "source": "q35",
+   "type": "semantique",
+   "categorie": "inspection du travail",
+   "question": "هل يمكن لمفتش الشغل أن يدخل إلى مصنع ليلا دون إشعار مسبق؟",
+   "question_source": "Un inspecteur du travail peut-il entrer dans une usine la nuit sans prévenir ?",
+   "articles_attendus": [
+    533
+   ]
+  },
+  {
+   "id": "q36",
+   "source": "q36",
+   "type": "lexical",
+   "categorie": "inspection du travail",
+   "question": "ما هو الأجل الأدنى الذي يجب أن يمنحه إنذار مفتش الشغل للمشغل في مجال الصحة والسلامة؟",
+   "question_source": "Quel délai minimal une mise en demeure de l'inspecteur doit-elle laisser à l'employeur en matière d'hygiène et de sécurité ?",
+   "articles_attendus": [
+    540
+   ]
+  },
+  {
+   "id": "q37",
+   "source": "q37",
+   "type": "semantique",
+   "categorie": "inspection du travail",
+   "question": "هل يمكن لمفتشية الشغل أن تتدخل للتصالح بين أجير ومشغله في حالة نزاع؟",
+   "question_source": "L'inspection du travail peut-elle intervenir pour concilier un salarié et son employeur en conflit ?",
+   "articles_attendus": [
+    532
+   ]
+  },
+  {
+   "id": "q38",
+   "source": "q38",
+   "type": "semantique",
+   "categorie": "travail temporaire",
+   "question": "في أي حالات يمكن للمقاولة أن تلجأ إلى أجراء مقاولات التشغيل المؤقت؟",
+   "question_source": "Dans quels cas une entreprise peut-elle faire appel à des intérimaires ?",
+   "articles_attendus": [
+    496
+   ]
+  },
+  {
+   "id": "q39",
+   "source": "q39",
+   "type": "semantique",
+   "categorie": "travail temporaire",
+   "question": "ما هي المدة التي يمكن أن تستغرقها مهمة شغل مؤقت مرتبطة بتزايد مؤقت في نشاط المقاولة؟",
+   "question_source": "Combien de temps peut durer une mission d'intérim liée à un surcroît temporaire d'activité ?",
+   "articles_attendus": [
+    500
+   ]
+  },
+  {
+   "id": "q40",
+   "source": "q40",
+   "type": "lexical",
+   "categorie": "travail temporaire",
+   "question": "ما هي المدة القصوى لفترة الاختبار بالنسبة لأجير مؤقت مدة عقده ستة أسابيع؟",
+   "question_source": "Quelle est la période d'essai maximale d'un intérimaire dont le contrat dure six semaines ?",
+   "articles_attendus": [
+    502
+   ]
+  }
+ ],
+ "hors_perimetre": [
+  {
+   "id": "h01",
+   "source": "h01",
+   "type": "hors_perimetre",
+   "categorie": "droit pénal",
+   "question": "ما هي عقوبة الحبس التي ينص عليها القانون الجنائي بالنسبة للسرقة العادية؟",
+   "question_source": "Quelle est la peine de prison prévue par le Code pénal pour un vol simple ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h02",
+   "source": "h02",
+   "type": "hors_perimetre",
+   "categorie": "droit pénal",
+   "question": "بعد كم سنة تتقادم الجناية في المغرب؟",
+   "question_source": "Au bout de combien d'années un crime est-il prescrit au Maroc ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h03",
+   "source": "h03",
+   "type": "hors_perimetre",
+   "categorie": "droit pénal",
+   "question": "ما هي العقوبة التي يتعرض لها سائق يقود في حالة سكر؟",
+   "question_source": "Quelle sanction encourt un automobiliste qui conduit en état d'ivresse ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h04",
+   "source": "h04",
+   "type": "hors_perimetre",
+   "categorie": "fiscalité",
+   "question": "ما هو السعر العادي للضريبة على القيمة المضافة في المغرب؟",
+   "question_source": "Quel est le taux normal de la TVA au Maroc ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h05",
+   "source": "h05",
+   "type": "hors_perimetre",
+   "categorie": "fiscalité",
+   "question": "ما هو جدول الضريبة على الدخل المطبق على الأجور؟",
+   "question_source": "Quel est le barème de l'impôt sur le revenu appliqué aux salaires ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h06",
+   "source": "h06",
+   "type": "hors_perimetre",
+   "categorie": "fiscalité",
+   "question": "ما هو سعر الضريبة على الشركات بالنسبة للمقاولات الصغرى والمتوسطة؟",
+   "question_source": "Quel est le taux de l'impôt sur les sociétés pour une PME ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h07",
+   "source": "h07",
+   "type": "hors_perimetre",
+   "categorie": "droit de la famille",
+   "question": "ما هو السن الأدنى القانوني للزواج حسب مدونة الأسرة؟",
+   "question_source": "Quel est l'âge minimum légal pour se marier selon le Code de la famille ?",
+   "articles_attendus": []
+  },
+  {
+   "id": "h08",
+   "source": "h08",
+   "type": "hors_perimetre",
+   "categorie": "droit de la famille",
+   "question": "ما هي مسطرة الطلاق الاتفاقي؟",
+   "question_source": "Quelle est la procédure de divorce par consentement mutuel ?",
+   "articles_attendus": []
+  }
+ ]
+}

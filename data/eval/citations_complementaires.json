@@ -1,0 +1,75 @@
+{
+ "regle": "Un article cité hors de articles_attendus est accepté si son propre texte répond à une partie de la question telle qu'elle est posée (et non à la seule réponse du modèle). Les autres restent comptés comme erreurs.",
+ "provenance": "Annoté le 2026-12-10 par l'auteur, APRÈS observation des réponses générées (toutes les paires question/article citées hors liste par gpt-oss-120b et Qwen2.5-7B sur les 40 questions, 27 paires). Biais possible en faveur du système : la précision stricte, calculée sur articles_attendus seuls, reste la métrique de référence.",
+ "acceptes": {
+  "q02": {
+   "17": "CDD possible à l'ouverture d'une entreprise ou d'un établissement, ou au lancement d'un produit : une des « situations » demandées."
+  },
+  "q09": {
+   "78": "Amende de 300 à 500 dirhams pour non-respect du préavis : une somme due par la partie fautive.",
+   "255": "L'employeur peut compenser l'indemnité de préavis due par le salarié qui part sans préavis avec son indemnité de congé."
+  },
+  "q24": {
+   "154": "Suspension de sept semaines avant et sept semaines après l'accouchement : la durée du congé."
+  },
+  "q28": {
+   "143": "Âge minimal d'admission au travail (quinze ans révolus) : condition pour qu'un adolescent de 15 ans travaille.",
+   "176": "Dérogation temporaire à l'interdiction du travail de nuit des mineurs de moins de seize ans."
+  },
+  "q29": {
+   "180": "Interdiction d'employer les moins de 18 ans à des travaux « tant au jour qu'au fond » nuisibles à leur croissance.",
+   "181": "Interdiction d'occuper les moins de 18 ans à des travaux présentant un danger excessif."
+  },
+  "q30": {
+   "143": "Âge minimal de quinze ans : c'est pourquoi un enfant de 12 ans a besoin de l'autorisation de l'article 145."
+  },
+  "q31": {
+   "398": "Qui peut constituer librement un syndicat professionnel : condition préalable à la constitution."
+  },
+  "q33": {
+   "417": "Déchéance de plein droit des dirigeants condamnés : condition pour diriger un syndicat."
+  },
+  "q35": {
+   "534": "Les inspecteurs informent l'employeur de leur présence, sauf si cet avis nuit à l'efficacité du contrôle : « sans prévenir »."
+  }
+ },
+ "refuses": {
+  "q02": {
+   "19": "Maintien des contrats en cas de changement d'employeur : sans rapport avec le recours au CDD."
+  },
+  "q05": {
+   "83": "Propre aux voyageurs, représentants et placiers."
+  },
+  "q09": {
+   "43": "Principe du préavis, ne dit pas ce qui est dû en cas de non-respect."
+  },
+  "q11": {
+   "55": "Base de calcul de l'indemnité, pas l'ancienneté requise."
+  },
+  "q14": {
+   "57": "Éléments du salaire pris en compte, pas l'indemnité du délégué."
+  },
+  "q15": {
+   "70": "Licenciement pour motifs économiques, pas le plafond des dommages-intérêts.",
+   "82": "Propre aux voyageurs, représentants et placiers."
+  },
+  "q22": {
+   "232": "Augmentation à l'ancienneté, sans rapport avec l'âge.",
+   "253": "Salariés travaillant par roulement."
+  },
+  "q30": {
+   "146": "Publicité incitant les mineurs à devenir artistes : pas une condition pour jouer.",
+   "147": "Tours de force et acrobaties : pas le rôle de comédien."
+  },
+  "q34": {
+   "66": "Seuil de dix salariés pour le licenciement économique, pas pour l'élection des délégués.",
+   "451": "Élections partielles."
+  },
+  "q39": {
+   "496": "Cas de recours à l'intérim, sans durée."
+  },
+  "q40": {
+   "14": "Période d'essai des CDD de droit commun ; celle de l'intérimaire relève de l'article 502."
+  }
+ }
+}

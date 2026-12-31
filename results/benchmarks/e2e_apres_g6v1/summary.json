@@ -1,0 +1,254 @@
+{
+ "label": "apres",
+ "src": "src",
+ "generator": "local:Qwen/Qwen2.5-1.5B-Instruct:4bit",
+ "verify": true,
+ "synonyms": true,
+ "rerank_device": "auto",
+ "chargement_s": 40.6,
+ "eval": {
+  "n_in": 40,
+  "n_out": 8,
+  "generator": [
+   "local:Qwen/Qwen2.5-1.5B-Instruct:4bit"
+  ],
+  "recall@5_contexte": 0.963,
+  "mrr@5_contexte": 0.902,
+  "refus_correct": [
+   1,
+   8
+  ],
+  "refus_a_tort": [
+   0.4,
+   40
+  ],
+  "citation_precision": [
+   0.635,
+   24
+  ],
+  "citation_precision_elargie": [
+   0.691,
+   24
+  ],
+  "citation_recall": [
+   0.812,
+   24
+  ],
+  "motifs_refus": {
+   "dans:non_justifiee": 8,
+   "dans:affirmation_contredite": 4,
+   "dans:chiffre_non_justifie": 4,
+   "hors:hors_domaine": 7,
+   "hors:affirmation_contredite": 1
+  },
+  "latence_s": 67.7
+ },
+ "signales": [
+  {
+   "id": "s01",
+   "question": "Quelle est la durée légale du travail ?",
+   "refused": false,
+   "refusal_reason": null,
+   "cited_articles": [
+    184
+   ],
+   "context_articles": [
+    184,
+    188,
+    189,
+    191,
+    17
+   ]
+  },
+  {
+   "id": "s02",
+   "question": "quels sont les droits du salarié en cas de licenciement abusif ?",
+   "refused": false,
+   "refusal_reason": null,
+   "cited_articles": [
+    41
+   ],
+   "context_articles": [
+    41,
+    59,
+    70,
+    40,
+    52
+   ]
+  },
+  {
+   "id": "s03",
+   "question": "je suis enceinte combien de temps de congé",
+   "refused": false,
+   "refusal_reason": null,
+   "cited_articles": [
+    152,
+    154
+   ],
+   "context_articles": [
+    152,
+    154,
+    156,
+    269,
+    153
+   ]
+  },
+  {
+   "id": "s04",
+   "question": "Quel est le préavis de démission et quelle indemnité de licenciement ?",
+   "refused": true,
+   "refusal_reason": "citation_hors_contexte",
+   "cited_articles": [],
+   "context_articles": [
+    70,
+    59,
+    61,
+    78,
+    82
+   ]
+  },
+  {
+   "id": "s05",
+   "question": "Combien de jours de congé annuel payé ?",
+   "refused": true,
+   "refusal_reason": "non_justifiee",
+   "cited_articles": [],
+   "context_articles": [
+    240,
+    232,
+    231,
+    238,
+    235
+   ]
+  },
+  {
+   "id": "s06",
+   "question": "ما هي مدة العطلة السنوية المؤداة عنها الأجر؟",
+   "refused": false,
+   "refusal_reason": null,
+   "cited_articles": [
+    244,
+    235,
+    231
+   ],
+   "context_articles": [
+    232,
+    244,
+    235,
+    231,
+    240
+   ]
+  },
+  {
+   "id": "s07",
+   "question": "article 53",
+   "refused": true,
+   "refusal_reason": "affirmation_contredite",
+   "cited_articles": [],
+   "context_articles": [
+    53,
+    58,
+    547,
+    462,
+    35
+   ]
+  },
+  {
+   "id": "s08",
+   "question": "licenciement abusif",
+   "refused": false,
+   "refusal_reason": null,
+   "cited_articles": [
+    39
+   ],
+   "context_articles": [
+    40,
+    41,
+    59,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "s09",
+   "question": "comment on divorce au maroc ?",
+   "refused": true,
+   "refusal_reason": "hors_domaine",
+   "cited_articles": [],
+   "context_articles": [
+    165,
+    514,
+    513,
+    586,
+    416
+   ]
+  },
+  {
+   "id": "s10",
+   "question": "Que prévoit la jurisprudence sur le licenciement ?",
+   "refused": true,
+   "refusal_reason": "hors_corpus",
+   "cited_articles": [],
+   "context_articles": [
+    66,
+    70,
+    64,
+    65,
+    67
+   ]
+  },
+  {
+   "id": "s11",
+   "question": "c'est quoi le premier salaire un jeune diplômé ?",
+   "refused": true,
+   "refusal_reason": "score_retrieval",
+   "cited_articles": [],
+   "context_articles": [
+    350,
+    345,
+    358,
+    105,
+    359
+   ]
+  }
+ ],
+ "affirmations_affichees": {
+  "reponses": 29,
+  "affirmations": 79,
+  "non_verifiees": 16,
+  "reponses_avec_non_verifiee": 16
+ },
+ "temps_s": {
+  "retrieval_s": {
+   "moyenne": 2.425,
+   "p50": 2.381,
+   "p95": 3.204,
+   "n": 59
+  },
+  "rerank_s": {
+   "moyenne": 2.245,
+   "p50": 2.172,
+   "p95": 3.043,
+   "n": 58
+  },
+  "generation_s": {
+   "moyenne": 58.135,
+   "p50": 19.463,
+   "p95": 55.39,
+   "n": 59
+  },
+  "verify_s": {
+   "moyenne": 4.343,
+   "p50": 3.635,
+   "p95": 10.917,
+   "n": 48
+  },
+  "wall_s": {
+   "moyenne": 64.094,
+   "p50": 25.693,
+   "p95": 63.4,
+   "n": 59
+  }
+ },
+ "vram_max_mib": 3691
+}

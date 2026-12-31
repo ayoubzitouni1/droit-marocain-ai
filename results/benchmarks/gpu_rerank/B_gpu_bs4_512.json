@@ -1,0 +1,237 @@
+{
+ "config": "B_gpu_bs4_512",
+ "dev": "cuda",
+ "bs": 4,
+ "ml": 512,
+ "qwen": true,
+ "empty": false,
+ "rerank_mean": 1.64,
+ "rerank_p50": 1.674,
+ "rerank_p95": 2.041,
+ "rerank_max": 2.185,
+ "vram_peak_smi_mib": 3851,
+ "torch_max_reserved_mib": 3776,
+ "rows": [
+  {
+   "q": "Quelle est la durée légale du travail ?",
+   "rerank_s": 1.51,
+   "total_s": 1.62,
+   "smi_mib": 3495,
+   "top": [
+    184,
+    188,
+    189,
+    191,
+    17
+   ]
+  },
+  {
+   "q": "article 53",
+   "rerank_s": 0,
+   "total_s": 0.098,
+   "smi_mib": 3613,
+   "top": [
+    53,
+    58,
+    547,
+    462,
+    35
+   ]
+  },
+  {
+   "q": "Combien de jours de congé annuel payé ?",
+   "rerank_s": 1.505,
+   "total_s": 1.611,
+   "smi_mib": 3641,
+   "top": [
+    240,
+    232,
+    231,
+    238,
+    235
+   ]
+  },
+  {
+   "q": "Quelle est la durée de la période d'essai pour un cadre ?",
+   "rerank_s": 2.041,
+   "total_s": 2.234,
+   "smi_mib": 3641,
+   "top": [
+    14,
+    13,
+    502,
+    80,
+    82
+   ]
+  },
+  {
+   "q": "Que prévoit la loi concernant les heures supplémentaires ?",
+   "rerank_s": 1.586,
+   "total_s": 1.736,
+   "smi_mib": 3641,
+   "top": [
+    201,
+    197,
+    200,
+    199,
+    202
+   ]
+  },
+  {
+   "q": "quels sont les droits du salarié en cas de licenciement abusif ?",
+   "rerank_s": 2.185,
+   "total_s": 2.325,
+   "smi_mib": 3701,
+   "top": [
+    41,
+    59,
+    70,
+    40,
+    52
+   ]
+  },
+  {
+   "q": "je suis enceinte combien de temps de congé",
+   "rerank_s": 1.664,
+   "total_s": 1.779,
+   "smi_mib": 3701,
+   "top": [
+    152,
+    154,
+    156,
+    269,
+    153
+   ]
+  },
+  {
+   "q": "duree du conje de maternite ?",
+   "rerank_s": 1.625,
+   "total_s": 1.773,
+   "smi_mib": 3701,
+   "top": [
+    152,
+    154,
+    156,
+    269,
+    270
+   ]
+  },
+  {
+   "q": "Quel est le préavis de démission et quelle indemnité de licenciement ?",
+   "rerank_s": 1.774,
+   "total_s": 1.906,
+   "smi_mib": 3701,
+   "top": [
+    70,
+    59,
+    61,
+    78,
+    82
+   ]
+  },
+  {
+   "q": "c'est quoi le premier salaire un jeune diplômé ?",
+   "rerank_s": 1.674,
+   "total_s": 1.874,
+   "smi_mib": 3753,
+   "top": [
+    350,
+    345,
+    358,
+    105,
+    359
+   ]
+  },
+  {
+   "q": "comment on divorce au maroc ?",
+   "rerank_s": 1.857,
+   "total_s": 2.015,
+   "smi_mib": 3753,
+   "top": [
+    165,
+    514,
+    513,
+    586,
+    416
+   ]
+  },
+  {
+   "q": "licenciement abusif",
+   "rerank_s": 1.862,
+   "total_s": 1.991,
+   "smi_mib": 3753,
+   "top": [
+    40,
+    41,
+    59,
+    42,
+    39
+   ]
+  },
+  {
+   "q": "divorce",
+   "rerank_s": 1.98,
+   "total_s": 2.131,
+   "smi_mib": 3851,
+   "top": [
+    274,
+    41,
+    413,
+    76,
+    390
+   ]
+  },
+  {
+   "q": "Quel est le salaire minimum légal ?",
+   "rerank_s": 1.785,
+   "total_s": 1.931,
+   "smi_mib": 3851,
+   "top": [
+    358,
+    357,
+    356,
+    359,
+    387
+   ]
+  },
+  {
+   "q": "travail de nuit des femmes",
+   "rerank_s": 1.775,
+   "total_s": 1.933,
+   "smi_mib": 3851,
+   "top": [
+    172,
+    177,
+    174,
+    175,
+    178
+   ]
+  },
+  {
+   "q": "Quelles sont les obligations de l'employeur en matière d'hygiène et de sécurité ?",
+   "rerank_s": 1.537,
+   "total_s": 1.72,
+   "smi_mib": 3851,
+   "top": [
+    281,
+    295,
+    24,
+    288,
+    337
+   ]
+  },
+  {
+   "q": "délégués des salariés élection",
+   "rerank_s": 1.527,
+   "total_s": 1.664,
+   "smi_mib": 3851,
+   "top": [
+    434,
+    437,
+    447,
+    448,
+    450
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{"id": "q01", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q02", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q03", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": 1.0, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q04", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": 1.0, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q05", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q06", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q07", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q08", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q09", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q10", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q11", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q12", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q13", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q14", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q15", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}
+{"id": "q16", "config": "dense", "judge": "gemini:gemini-3.8-flash", "generator": "groq:openai/gpt-oss-120b", "faithfulness": null, "answer_relevancy": null, "context_precision": null, "context_recall": null}

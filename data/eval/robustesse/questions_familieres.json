@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "description": "Questions en langage familier (registre oral, abréviations, tournures courtes). Rédigées le 12/12/2026 AVANT tout entraînement et figées : elles servent à mesurer l'effet du fine-tuning sur les formulations familières. Les articles attendus ont été vérifiés en lisant leur texte dans data/processed/articles.json. Aucune de ces questions n'est utilisée pour l'entraînement (les questions synthétiques proches sont filtrées).",
+  "hors_perimetre": "le Code du travail ne traite pas ces sujets (fh06 : la rémunération des stages n'y est pas régie ; l'article 5 ne parle que des accidents du travail des stagiaires en formation-insertion)"
+ },
+ "questions": [
+  {
+   "id": "f01",
+   "type": "familier",
+   "question": "mon patron peut me virer sans préavis pendant l'essai ?",
+   "articles_attendus": [
+    13
+   ]
+  },
+  {
+   "id": "f02",
+   "type": "familier",
+   "question": "c'est quoi le salaire minimum au maroc ?",
+   "articles_attendus": [
+    356,
+    358
+   ]
+  },
+  {
+   "id": "f03",
+   "type": "familier",
+   "question": "c'est quoi le premier salaire un jeune diplômé ?",
+   "articles_attendus": [
+    345,
+    356,
+    358
+   ]
+  },
+  {
+   "id": "f04",
+   "type": "familier",
+   "question": "j'ai droit à combien de jours de vacances par an ?",
+   "articles_attendus": [
+    231
+   ]
+  },
+  {
+   "id": "f05",
+   "type": "familier",
+   "question": "je touche combien si on me vire après 5 ans de boulot ?",
+   "articles_attendus": [
+    53
+   ]
+  },
+  {
+   "id": "f06",
+   "type": "familier",
+   "question": "le patron peut me faire bosser plus de 44h par semaine ?",
+   "articles_attendus": [
+    184,
+    196
+   ]
+  },
+  {
+   "id": "f07",
+   "type": "familier",
+   "question": "les heures sup elles sont payées combien en plus ?",
+   "articles_attendus": [
+    201
+   ]
+  },
+  {
+   "id": "f08",
+   "type": "familier",
+   "question": "ma femme vient d'accoucher, j'ai droit à des jours off ?",
+   "articles_attendus": [
+    269
+   ]
+  },
+  {
+   "id": "f09",
+   "type": "familier",
+   "question": "je suis enceinte, je peux m'arrêter combien de temps ?",
+   "articles_attendus": [
+    152
+   ]
+  },
+  {
+   "id": "f10",
+   "type": "familier",
+   "question": "on a le droit de faire travailler un gamin de 14 ans ?",
+   "articles_attendus": [
+    143
+   ]
+  },
+  {
+   "id": "f11",
+   "type": "familier",
+   "question": "qu'est-ce qui compte comme faute grave pour se faire virer direct ?",
+   "articles_attendus": [
+    39
+   ]
+  },
+  {
+   "id": "f12",
+   "type": "familier",
+   "question": "je veux quitter mon taf en CDI, je dois prévenir avant ?",
+   "articles_attendus": [
+    43
+   ]
+  },
+  {
+   "id": "f13",
+   "type": "familier",
+   "question": "mon employeur me donne jamais de fiche de paie, c'est normal ?",
+   "articles_attendus": [
+    370
+   ]
+  },
+  {
+   "id": "f14",
+   "type": "familier",
+   "question": "on doit être payé tous les combien ?",
+   "articles_attendus": [
+    363
+   ]
+  },
+  {
+   "id": "f15",
+   "type": "familier",
+   "question": "est-ce qu'on a forcément un jour de repos par semaine ?",
+   "articles_attendus": [
+    205
+   ]
+  },
+  {
+   "id": "f16",
+   "type": "familier",
+   "question": "un contrat en CDD pour une nouvelle boîte ça peut durer combien max ?",
+   "articles_attendus": [
+    17
+   ]
+  },
+  {
+   "id": "f17",
+   "type": "familier",
+   "question": "j'ai été viré, j'ai combien de temps pour aller au tribunal ?",
+   "articles_attendus": [
+    65
+   ]
+  },
+  {
+   "id": "f18",
+   "type": "familier",
+   "question": "je reprends le boulot après mon bébé, j'ai du temps pour allaiter ?",
+   "articles_attendus": [
+    161
+   ]
+  },
+  {
+   "id": "f19",
+   "type": "familier",
+   "question": "à partir de combien de salariés faut des délégués du personnel ?",
+   "articles_attendus": [
+    430
+   ]
+  },
+  {
+   "id": "f20",
+   "type": "familier",
+   "question": "mon chef me harcèle sexuellement, je peux partir et c'est considéré comme un licenciement ?",
+   "articles_attendus": [
+    40
+   ]
+  },
+  {
+   "id": "f21",
+   "type": "familier",
+   "question": "à quel âge on part à la retraite ?",
+   "articles_attendus": [
+    526
+   ]
+  },
+  {
+   "id": "f22",
+   "type": "familier",
+   "question": "quand je quitte la boîte, le patron doit me filer un papier qui prouve que j'ai bossé là ?",
+   "articles_attendus": [
+    72
+   ]
+  },
+  {
+   "id": "f23",
+   "type": "familier",
+   "question": "un intérimaire qui remplace quelqu'un, ça peut durer combien de temps ?",
+   "articles_attendus": [
+    500
+   ]
+  },
+  {
+   "id": "f24",
+   "type": "familier",
+   "question": "une femme peut être payée moins qu'un homme pour le même boulot ?",
+   "articles_attendus": [
+    346
+   ]
+  },
+  {
+   "id": "f25",
+   "type": "familier",
+   "question": "je suis malade depuis 7 mois, ils peuvent me considérer comme démissionnaire ?",
+   "articles_attendus": [
+    272
+   ]
+  },
+  {
+   "id": "f26",
+   "type": "familier",
+   "question": "on peut me payer mon salaire en euros ?",
+   "articles_attendus": [
+    362
+   ]
+  },
+  {
+   "id": "f27",
+   "type": "familier",
+   "question": "le jour férié on bosse ou pas ?",
+   "articles_attendus": [
+    217
+   ]
+  },
+  {
+   "id": "f28",
+   "type": "familier",
+   "question": "si je me fais virer abusivement j'ai droit à quoi ?",
+   "articles_attendus": [
+    41,
+    59
+   ]
+  }
+ ],
+ "hors_perimetre": [
+  {
+   "id": "fh01",
+   "type": "hors_perimetre",
+   "question": "c'est combien la TVA au maroc ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  },
+  {
+   "id": "fh02",
+   "type": "hors_perimetre",
+   "question": "comment je fais pour créer une SARL ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  },
+  {
+   "id": "fh03",
+   "type": "hors_perimetre",
+   "question": "je risque quoi en prison pour un vol ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  },
+  {
+   "id": "fh04",
+   "type": "hors_perimetre",
+   "question": "comment on divorce au maroc ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  },
+  {
+   "id": "fh05",
+   "type": "hors_perimetre",
+   "question": "c'est combien un visa pour la france ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  },
+  {
+   "id": "fh06",
+   "type": "hors_perimetre",
+   "question": "un stage PFE de 6 mois doit être payé combien ?",
+   "articles_attendus": [],
+   "reponse_reference": "REFUS"
+  }
+ ]
+}

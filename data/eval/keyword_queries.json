@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "description": "Jeu complémentaire, déclaré avant toute exécution : requêtes courtes par mots-clés, pour tester l'hypothèse « les requêtes du domaine sont souvent lexicales et le dense seul les rate ». Séparé des 40 questions principales ; ses résultats sont rapportés dans un tableau distinct et ne servent à régler aucun paramètre.",
+    "regle_articles_attendus": "ref_article : l'article cité lui-même. nombre / terme : TOUS les articles dont le texte contient `cle` (insensible à la casse, frontières de mot), à l'exception de l'article 586 (liste des textes abrogés, qui ne fait que les nommer). Contrôlé automatiquement par src/verify_questions.py --keywords.",
+    "exclu": "« loi 65-99 » : la chaîne n'apparaît dans le texte d'aucun article (seulement dans l'en-tête ajouté à chaque chunk) ; aucune réponse au niveau article n'est donc définissable."
+  },
+  "questions": [
+    {"id": "k01", "type": "ref_article", "categorie": "mots-clés", "question": "article 53", "cle": null, "articles_attendus": [53]},
+    {"id": "k02", "type": "ref_article", "categorie": "mots-clés", "question": "art. 425", "cle": null, "articles_attendus": [425]},
+    {"id": "k03", "type": "ref_article", "categorie": "mots-clés", "question": "article 184", "cle": null, "articles_attendus": [184]},
+    {"id": "k04", "type": "ref_article", "categorie": "mots-clés", "question": "article 39 faute grave", "cle": null, "articles_attendus": [39]},
+    {"id": "k05", "type": "ref_article", "categorie": "mots-clés", "question": "article 16", "cle": null, "articles_attendus": [16]},
+    {"id": "k06", "type": "ref_article", "categorie": "mots-clés", "question": "article 500", "cle": null, "articles_attendus": [500]},
+    {"id": "k07", "type": "ref_article", "categorie": "mots-clés", "question": "art 143", "cle": null, "articles_attendus": [143]},
+    {"id": "k08", "type": "ref_article", "categorie": "mots-clés", "question": "article 526", "cle": null, "articles_attendus": [526]},
+    {"id": "k09", "type": "nombre", "categorie": "mots-clés", "question": "2496 heures", "cle": "2496 heures", "articles_attendus": [184]},
+    {"id": "k10", "type": "nombre", "categorie": "mots-clés", "question": "36 mois", "cle": "36 mois", "articles_attendus": [41]},
+    {"id": "k11", "type": "nombre", "categorie": "mots-clés", "question": "6% délégués", "cle": "6%", "articles_attendus": [425]},
+    {"id": "k12", "type": "nombre", "categorie": "mots-clés", "question": "191 heures", "cle": "191 heures", "articles_attendus": [238]},
+    {"id": "k13", "type": "nombre", "categorie": "mots-clés", "question": "dix kilomètres préavis", "cle": "dix kilomètres", "articles_attendus": [49]},
+    {"id": "k14", "type": "nombre", "categorie": "mots-clés", "question": "cinquante-deux semaines", "cle": "cinquante-deux semaines", "articles_attendus": [55]},
+    {"id": "k15", "type": "nombre", "categorie": "mots-clés", "question": "soixante ans retraite", "cle": "soixante ans", "articles_attendus": [526]},
+    {"id": "k16", "type": "terme", "categorie": "mots-clés", "question": "travail par roulement", "cle": "travail par roulement", "articles_attendus": [187]},
+    {"id": "k17", "type": "terme", "categorie": "mots-clés", "question": "harcèlement sexuel", "cle": "harcèlement sexuel", "articles_attendus": [40]},
+    {"id": "k18", "type": "terme", "categorie": "mots-clés", "question": "agences artistiques", "cle": "agences artistiques", "articles_attendus": [492, 493]},
+    {"id": "k19", "type": "terme", "categorie": "mots-clés", "question": "économat", "cle": "économat", "articles_attendus": [392]},
+    {"id": "k20", "type": "terme", "categorie": "mots-clés", "question": "saisie-arrêt salaire", "cle": "saisie-arrêt", "articles_attendus": [390]},
+    {"id": "k21", "type": "terme", "categorie": "mots-clés", "question": "certificat de travail", "cle": "certificat de travail", "articles_attendus": [72, 78]},
+    {"id": "k22", "type": "terme", "categorie": "mots-clés", "question": "chambre d'allaitement", "cle": "chambre spéciale d'allaitement", "articles_attendus": [162, 165]}
+  ],
+  "hors_perimetre": []
+}

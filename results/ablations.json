@@ -1,0 +1,162 @@
+{
+ "metrics": {
+  "dense": {
+   "n_in": 40,
+   "n_out": 8,
+   "generator": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "recall@5_contexte": 0.988,
+   "mrr@5_contexte": 0.888,
+   "refus_correct": [
+    1,
+    8
+   ],
+   "refus_a_tort": [
+    0,
+    40
+   ],
+   "citation_precision": [
+    0.875,
+    40
+   ],
+   "citation_precision_elargie": [
+    0.963,
+    40
+   ],
+   "citation_recall": [
+    0.963,
+    40
+   ],
+   "motifs_refus": {
+    "hors:modele": 8
+   },
+   "latence_s": 8.3,
+   "judge": [
+    "gemini:gemini-3.8-flash"
+   ],
+   "faithfulness": [
+    1.0,
+    2
+   ],
+   "answer_relevancy": [
+    null,
+    0
+   ],
+   "context_precision": [
+    null,
+    0
+   ],
+   "context_recall": [
+    null,
+    0
+   ],
+   "recall@5_motscles": 0.5227
+  },
+  "dense+bm25": {
+   "n_in": 40,
+   "n_out": 8,
+   "generator": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "recall@5_contexte": 0.912,
+   "mrr@5_contexte": 0.782,
+   "refus_correct": [
+    1,
+    8
+   ],
+   "refus_a_tort": [
+    0.075,
+    40
+   ],
+   "citation_precision": [
+    0.901,
+    37
+   ],
+   "citation_precision_elargie": [
+    0.95,
+    37
+   ],
+   "citation_recall": [
+    0.986,
+    37
+   ],
+   "motifs_refus": {
+    "dans:modele": 3,
+    "hors:modele": 8
+   },
+   "latence_s": 8.4,
+   "judge": [],
+   "faithfulness": [
+    null,
+    0
+   ],
+   "answer_relevancy": [
+    null,
+    0
+   ],
+   "context_precision": [
+    null,
+    0
+   ],
+   "context_recall": [
+    null,
+    0
+   ],
+   "recall@5_motscles": 0.6591
+  },
+  "dense+bm25+rerank": {
+   "n_in": 40,
+   "n_out": 8,
+   "generator": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "recall@5_contexte": 0.938,
+   "mrr@5_contexte": 0.896,
+   "refus_correct": [
+    1,
+    8
+   ],
+   "refus_a_tort": [
+    0.05,
+    40
+   ],
+   "citation_precision": [
+    0.93,
+    38
+   ],
+   "citation_precision_elargie": [
+    1.0,
+    38
+   ],
+   "citation_recall": [
+    0.987,
+    38
+   ],
+   "motifs_refus": {
+    "dans:modele": 2,
+    "hors:modele": 8
+   },
+   "latence_s": 8.1,
+   "judge": [],
+   "faithfulness": [
+    null,
+    0
+   ],
+   "answer_relevancy": [
+    null,
+    0
+   ],
+   "context_precision": [
+    null,
+    0
+   ],
+   "context_recall": [
+    null,
+    0
+   ],
+   "recall@5_motscles": 1.0
+  }
+ },
+ "python": "3.10.0"
+}

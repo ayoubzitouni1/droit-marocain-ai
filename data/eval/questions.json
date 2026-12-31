@@ -1,0 +1,826 @@
+{
+  "meta": {
+    "description": "Jeu d'évaluation du RAG Code du travail marocain (loi 65-99). 40 questions dans le périmètre, 8 hors périmètre (réponse attendue : refus).",
+    "corpus": "data/processed/articles.json (Version consolidée en date du 26 octobre 2011)",
+    "verification": "Chaque `preuves[].extrait` est une sous-chaîne exacte du texte de l'article indiqué ; contrôlé automatiquement par src/verify_questions.py. Les questions hors périmètre sont contrôlées par absence de mots-clés dans tout le corpus.",
+    "types": {
+      "lexical": "la question contient un numéro d'article, un nombre ou un terme technique exact présent dans l'article",
+      "semantique": "la question est une reformulation sans reprise littérale des termes clés de l'article",
+      "multi": "la réponse complète exige plusieurs articles"
+    },
+    "auteur": "rédigé à l'étape 4, réponses vérifiées dans articles.json"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "categorie": "contrat de travail",
+      "type": "semantique",
+      "question": "Combien de temps peut durer la période d'essai d'un cadre embauché en CDI ?",
+      "articles_attendus": [
+        14
+      ],
+      "preuves": [
+        {
+          "article": 14,
+          "extrait": "trois mois pour les cadres et assimilés"
+        },
+        {
+          "article": 14,
+          "extrait": "La période d'essai peut être renouvelée une seule fois."
+        }
+      ],
+      "reponse_reference": "Pour un contrat à durée indéterminée, la période d'essai est de trois mois pour les cadres et assimilés, renouvelable une seule fois (article 14)."
+    },
+    {
+      "id": "q02",
+      "categorie": "contrat de travail",
+      "type": "semantique",
+      "question": "Dans quelles situations un employeur a-t-il le droit de recourir à un contrat à durée déterminée ?",
+      "articles_attendus": [
+        16
+      ],
+      "preuves": [
+        {
+          "article": 16,
+          "extrait": "le remplacement d'un salarié par un autre dans le cas de suspension du contrat de travail de ce dernier, sauf si la suspension résulte d'un état de grève"
+        },
+        {
+          "article": 16,
+          "extrait": "l'accroissement temporaire de l'activité de l'entreprise"
+        },
+        {
+          "article": 16,
+          "extrait": "si le travail a un caractère saisonnier"
+        }
+      ],
+      "reponse_reference": "Le CDD ne peut être conclu que pour remplacer un salarié dont le contrat est suspendu (sauf grève), en cas d'accroissement temporaire d'activité, ou pour un travail saisonnier, ainsi que dans certains secteurs et cas exceptionnels fixés par voie réglementaire ou par convention collective (article 16)."
+    },
+    {
+      "id": "q03",
+      "categorie": "contrat de travail",
+      "type": "semantique",
+      "question": "Une société qui ouvre un nouvel établissement peut-elle embaucher en CDD, et pour combien de temps au maximum ?",
+      "articles_attendus": [
+        17
+      ],
+      "preuves": [
+        {
+          "article": 17,
+          "extrait": "il peut être conclu un contrat de travail à durée déterminée pour une période maximum d'une année renouvelable une seule fois"
+        },
+        {
+          "article": 17,
+          "extrait": "Passée cette période, le contrat devient dans tous les cas à durée indéterminée."
+        }
+      ],
+      "reponse_reference": "Oui, hors secteur agricole, lors de l'ouverture d'une entreprise ou d'un nouvel établissement, un CDD peut être conclu pour une année maximum, renouvelable une seule fois ; au-delà, le contrat devient à durée indéterminée (article 17)."
+    },
+    {
+      "id": "q04",
+      "categorie": "contrat de travail",
+      "type": "lexical",
+      "question": "Lorsqu'un contrat de travail est conclu par écrit, en combien d'exemplaires doit-il être établi ?",
+      "articles_attendus": [
+        15
+      ],
+      "preuves": [
+        {
+          "article": 15,
+          "extrait": "le contrat de travail doit être établi en deux exemplaires revêtus des signatures du salarié et de l'employeur légalisées par l'autorité compétente"
+        }
+      ],
+      "reponse_reference": "En deux exemplaires portant les signatures légalisées du salarié et de l'employeur ; le salarié conserve l'un des exemplaires (article 15)."
+    },
+    {
+      "id": "q05",
+      "categorie": "contrat de travail",
+      "type": "semantique",
+      "question": "Si l'employeur met fin à un CDD avant son terme sans faute grave du salarié, que doit-il lui verser ?",
+      "articles_attendus": [
+        33
+      ],
+      "preuves": [
+        {
+          "article": 33,
+          "extrait": "donne lieu à dommages-intérêts"
+        },
+        {
+          "article": 33,
+          "extrait": "équivaut au montant des salaires correspondant à la période allant de la date de la rupture jusqu'au terme fixé par le contrat"
+        }
+      ],
+      "reponse_reference": "Des dommages-intérêts égaux aux salaires correspondant à la période allant de la rupture jusqu'au terme prévu du contrat, sauf faute grave ou force majeure (article 33)."
+    },
+    {
+      "id": "q06",
+      "categorie": "préavis",
+      "type": "lexical",
+      "question": "Une clause du contrat peut-elle prévoir un délai de préavis de cinq jours ?",
+      "articles_attendus": [
+        43
+      ],
+      "preuves": [
+        {
+          "article": 43,
+          "extrait": "Est nulle, dans tous les cas, toute clause fixant le délai de préavis à moins de huit jours."
+        }
+      ],
+      "reponse_reference": "Non : toute clause fixant un préavis de moins de huit jours est nulle dans tous les cas, de même que toute clause fixant un préavis inférieur à la durée légale ou réglementaire (article 43)."
+    },
+    {
+      "id": "q07",
+      "categorie": "préavis",
+      "type": "semantique",
+      "question": "À partir de quel jour le préavis commence-t-il à courir ?",
+      "articles_attendus": [
+        44
+      ],
+      "preuves": [
+        {
+          "article": 44,
+          "extrait": "Le délai de préavis commence à courir le lendemain de la notification de la décision de mettre un terme au contrat."
+        }
+      ],
+      "reponse_reference": "Le lendemain de la notification de la décision de mettre fin au contrat (article 44)."
+    },
+    {
+      "id": "q08",
+      "categorie": "préavis",
+      "type": "multi",
+      "question": "Pendant son préavis, un salarié peut-il s'absenter pour chercher un nouvel emploi, et combien d'heures ?",
+      "articles_attendus": [
+        48,
+        49
+      ],
+      "preuves": [
+        {
+          "article": 48,
+          "extrait": "permissions d'absence rémunérées comme temps de travail effectif"
+        },
+        {
+          "article": 49,
+          "extrait": "à raison de deux heures par jour sans qu'elles puissent excéder huit heures dans une même semaine ou trente heures dans une période de trente jours consécutifs"
+        }
+      ],
+      "reponse_reference": "Oui, il bénéficie de permissions d'absence rémunérées (article 48), à raison de deux heures par jour, sans dépasser huit heures par semaine ni trente heures sur trente jours consécutifs (article 49)."
+    },
+    {
+      "id": "q09",
+      "categorie": "préavis",
+      "type": "semantique",
+      "question": "Que doit payer la partie qui rompt un CDI sans respecter le préavis ?",
+      "articles_attendus": [
+        51
+      ],
+      "preuves": [
+        {
+          "article": 51,
+          "extrait": "une indemnité de préavis égale à la rémunération qu'aurait perçue le salarié s'il était demeuré à son poste"
+        }
+      ],
+      "reponse_reference": "Hors faute grave, une indemnité de préavis égale à la rémunération que le salarié aurait perçue s'il était resté à son poste (article 51)."
+    },
+    {
+      "id": "q10",
+      "categorie": "préavis",
+      "type": "semantique",
+      "question": "Pendant la période d'essai, après plus d'une semaine de travail, quel préavis faut-il respecter pour un salarié payé au mois ?",
+      "articles_attendus": [
+        13
+      ],
+      "preuves": [
+        {
+          "article": 13,
+          "extrait": "huit jours avant la rupture s'il est payé au mois"
+        }
+      ],
+      "reponse_reference": "Après au moins une semaine de travail, et hors faute grave, la rupture de la période d'essai exige un préavis de huit jours pour un salarié payé au mois (deux jours s'il est payé à la journée, à la semaine ou à la quinzaine) (article 13)."
+    },
+    {
+      "id": "q11",
+      "categorie": "indemnité de licenciement",
+      "type": "lexical",
+      "question": "Après combien de mois d'ancienneté un salarié en CDI a-t-il droit à une indemnité de licenciement ?",
+      "articles_attendus": [
+        52
+      ],
+      "preuves": [
+        {
+          "article": 52,
+          "extrait": "en cas de licenciement après six mois de travail dans la même entreprise"
+        }
+      ],
+      "reponse_reference": "Après six mois de travail dans la même entreprise (article 52)."
+    },
+    {
+      "id": "q12",
+      "categorie": "indemnité de licenciement",
+      "type": "lexical",
+      "question": "Combien d'heures de salaire par année d'ancienneté compte l'indemnité de licenciement pour un salarié ayant 12 ans d'ancienneté ?",
+      "articles_attendus": [
+        53
+      ],
+      "preuves": [
+        {
+          "article": 53,
+          "extrait": "96 heures de salaire pour les cinq premières années d'ancienneté"
+        },
+        {
+          "article": 53,
+          "extrait": "144 heures de salaire pour la période d'ancienneté allant de 6 à 10 ans"
+        },
+        {
+          "article": 53,
+          "extrait": "192 heures de salaire pour la période d'ancienneté allant de 11 à 15 ans"
+        }
+      ],
+      "reponse_reference": "Le barème est progressif : 96 heures de salaire par année pour les cinq premières années, 144 heures pour les années 6 à 10, et 192 heures pour les années 11 à 15 (article 53)."
+    },
+    {
+      "id": "q13",
+      "categorie": "indemnité de licenciement",
+      "type": "semantique",
+      "question": "Sur quelle période de salaires se base-t-on pour calculer l'indemnité de licenciement ?",
+      "articles_attendus": [
+        55
+      ],
+      "preuves": [
+        {
+          "article": 55,
+          "extrait": "calculée sur la base de la moyenne des salaires perçus au cours des cinquante-deux semaines qui ont précédé la rupture du contrat"
+        }
+      ],
+      "reponse_reference": "Sur la moyenne des salaires perçus au cours des cinquante-deux semaines précédant la rupture du contrat (article 55)."
+    },
+    {
+      "id": "q14",
+      "categorie": "indemnité de licenciement",
+      "type": "semantique",
+      "question": "Un délégué du personnel licencié pendant son mandat touche-t-il une indemnité plus élevée ?",
+      "articles_attendus": [
+        58
+      ],
+      "preuves": [
+        {
+          "article": 58,
+          "extrait": "licenciés au cours de leur mandat, est majorée de 100%"
+        }
+      ],
+      "reponse_reference": "Oui, l'indemnité due au délégué des salariés ou au représentant syndical licencié au cours de son mandat est majorée de 100 % (article 58)."
+    },
+    {
+      "id": "q15",
+      "categorie": "indemnité de licenciement",
+      "type": "lexical",
+      "question": "En cas de licenciement abusif, quel est le plafond des dommages-intérêts que peut fixer le tribunal ?",
+      "articles_attendus": [
+        41
+      ],
+      "preuves": [
+        {
+          "article": 41,
+          "extrait": "sur la base du salaire d'un mois et demi par année ou fraction d'année de travail sans toutefois dépasser le plafond de 36 mois"
+        }
+      ],
+      "reponse_reference": "Le tribunal peut ordonner la réintégration ou des dommages-intérêts fixés à un mois et demi de salaire par année ou fraction d'année de travail, dans la limite de 36 mois (article 41)."
+    },
+    {
+      "id": "q16",
+      "categorie": "indemnité de licenciement",
+      "type": "lexical",
+      "question": "Selon l'article 39, à partir de combien de jours d'absence injustifiée y a-t-il faute grave ?",
+      "articles_attendus": [
+        39
+      ],
+      "preuves": [
+        {
+          "article": 39,
+          "extrait": "l'absence non justifiée du salarié pour plus de quatre jours ou de huit demi-journées pendant une période de douze mois"
+        }
+      ],
+      "reponse_reference": "L'absence non justifiée de plus de quatre jours ou de huit demi-journées sur une période de douze mois constitue une faute grave (article 39)."
+    },
+    {
+      "id": "q17",
+      "categorie": "durée légale du travail",
+      "type": "lexical",
+      "question": "La durée normale du travail est-elle de 44 heures par semaine dans les activités non agricoles ?",
+      "articles_attendus": [
+        184
+      ],
+      "preuves": [
+        {
+          "article": 184,
+          "extrait": "Dans les activités non agricoles, la durée normale de travail des salariés est fixée à 2288 heures par année ou 44 heures par semaine."
+        }
+      ],
+      "reponse_reference": "Oui : 2 288 heures par an ou 44 heures par semaine dans les activités non agricoles ; 2 496 heures par an dans les activités agricoles (article 184)."
+    },
+    {
+      "id": "q18",
+      "categorie": "durée légale du travail",
+      "type": "semantique",
+      "question": "De combien est majorée une heure supplémentaire faite à 23 heures dans une usine ?",
+      "articles_attendus": [
+        201
+      ],
+      "preuves": [
+        {
+          "article": 201,
+          "extrait": "de 50 % si elles sont effectuées entre 21 heures et 6 heures pour les activités non agricoles"
+        }
+      ],
+      "reponse_reference": "Dans les activités non agricoles, l'heure supplémentaire effectuée entre 21 heures et 6 heures est majorée de 50 % (article 201)."
+    },
+    {
+      "id": "q19",
+      "categorie": "durée légale du travail",
+      "type": "semantique",
+      "question": "Quelle majoration s'applique aux heures supplémentaires effectuées le jour de repos hebdomadaire ?",
+      "articles_attendus": [
+        201
+      ],
+      "preuves": [
+        {
+          "article": 201,
+          "extrait": "La majoration est portée respectivement à 50 % et à 100 % si les heures supplémentaires sont effectuées le jour du repos hebdomadaire du salarié"
+        }
+      ],
+      "reponse_reference": "La majoration passe à 50 % (heures de jour) et à 100 % (heures de nuit) le jour du repos hebdomadaire, même si un repos compensateur est accordé (article 201)."
+    },
+    {
+      "id": "q20",
+      "categorie": "durée légale du travail",
+      "type": "semantique",
+      "question": "Quelle est la durée minimale du repos hebdomadaire ?",
+      "articles_attendus": [
+        205
+      ],
+      "preuves": [
+        {
+          "article": 205,
+          "extrait": "un repos hebdomadaire d'au moins vingt-quatre heures allant de minuit à minuit"
+        }
+      ],
+      "reponse_reference": "Au moins vingt-quatre heures, de minuit à minuit (article 205)."
+    },
+    {
+      "id": "q21",
+      "categorie": "congés",
+      "type": "semantique",
+      "question": "Combien de jours de congé payé un salarié acquiert-il chaque mois ?",
+      "articles_attendus": [
+        231
+      ],
+      "preuves": [
+        {
+          "article": 231,
+          "extrait": "un jour et demi de travail effectif par mois de service"
+        },
+        {
+          "article": 231,
+          "extrait": "après six mois de service continu dans la même entreprise ou chez le même employeur"
+        }
+      ],
+      "reponse_reference": "Après six mois de service continu, un jour et demi de travail effectif par mois de service (deux jours pour les moins de dix-huit ans) (article 231)."
+    },
+    {
+      "id": "q22",
+      "categorie": "congés",
+      "type": "semantique",
+      "question": "Un salarié de 17 ans a-t-il droit à plus de congé annuel qu'un adulte ?",
+      "articles_attendus": [
+        231
+      ],
+      "preuves": [
+        {
+          "article": 231,
+          "extrait": "deux jours de travail effectif par mois de service pour les salariés âgés de moins de dix-huit ans"
+        }
+      ],
+      "reponse_reference": "Oui, les salariés de moins de dix-huit ans ont droit à deux jours de travail effectif par mois de service au lieu d'un jour et demi (article 231)."
+    },
+    {
+      "id": "q23",
+      "categorie": "congés",
+      "type": "semantique",
+      "question": "Le congé annuel augmente-t-il avec l'ancienneté, et jusqu'à quel maximum ?",
+      "articles_attendus": [
+        232
+      ],
+      "preuves": [
+        {
+          "article": 232,
+          "extrait": "augmentée à raison d'un jour et demi de travail effectif par période entière, continue ou non, de cinq années de service"
+        },
+        {
+          "article": 232,
+          "extrait": "porter la durée totale du congé à plus de trente jours de travail effectif"
+        }
+      ],
+      "reponse_reference": "Oui, d'un jour et demi par période de cinq années de service, sans que la durée totale dépasse trente jours de travail effectif (article 232)."
+    },
+    {
+      "id": "q24",
+      "categorie": "congés",
+      "type": "lexical",
+      "question": "Quelle est la durée du congé de maternité ?",
+      "articles_attendus": [
+        152
+      ],
+      "preuves": [
+        {
+          "article": 152,
+          "extrait": "dispose d'un congé de maternité de quatorze semaines"
+        }
+      ],
+      "reponse_reference": "Quatorze semaines, sauf stipulations plus favorables du contrat, de la convention collective ou du règlement intérieur (article 152)."
+    },
+    {
+      "id": "q25",
+      "categorie": "congés",
+      "type": "semantique",
+      "question": "Combien de jours de congé un père obtient-il à la naissance de son enfant ?",
+      "articles_attendus": [
+        269
+      ],
+      "preuves": [
+        {
+          "article": 269,
+          "extrait": "Tout salarié a droit, à l'occasion de chaque naissance, à un congé de trois jours."
+        },
+        {
+          "article": 269,
+          "extrait": "doivent être inclus dans la période d'un mois à compter de la date de la naissance"
+        }
+      ],
+      "reponse_reference": "Trois jours, continus ou non après entente avec l'employeur, à prendre dans le mois suivant la naissance ; la règle s'applique aussi en cas de reconnaissance de paternité (article 269)."
+    },
+    {
+      "id": "q26",
+      "categorie": "congés",
+      "type": "semantique",
+      "question": "Combien de jours d'absence un salarié peut-il prendre pour son propre mariage ?",
+      "articles_attendus": [
+        274
+      ],
+      "preuves": [
+        {
+          "article": 274,
+          "extrait": "du salarié : quatre jours"
+        }
+      ],
+      "reponse_reference": "Quatre jours pour le mariage du salarié (article 274)."
+    },
+    {
+      "id": "q27",
+      "categorie": "travail des mineurs",
+      "type": "semantique",
+      "question": "À partir de quel âge peut-on employer un enfant ?",
+      "articles_attendus": [
+        143
+      ],
+      "preuves": [
+        {
+          "article": 143,
+          "extrait": "avant l'âge de quinze ans révolus"
+        }
+      ],
+      "reponse_reference": "Les mineurs ne peuvent être employés avant l'âge de quinze ans révolus (article 143)."
+    },
+    {
+      "id": "q28",
+      "categorie": "travail des mineurs",
+      "type": "semantique",
+      "question": "Un adolescent de 15 ans peut-il travailler la nuit dans un commerce, et quelles heures sont considérées comme de nuit ?",
+      "articles_attendus": [
+        172
+      ],
+      "preuves": [
+        {
+          "article": 172,
+          "extrait": "il est interdit d'employer à un travail de nuit des mineurs âgés de moins de seize ans"
+        },
+        {
+          "article": 172,
+          "extrait": "Dans les activités non agricoles, est considéré comme travail de nuit tout travail exécuté entre 21 heures et 6 heures."
+        }
+      ],
+      "reponse_reference": "Non : il est interdit d'employer à un travail de nuit des mineurs âgés de moins de seize ans, sauf dérogations prévues par la loi ; dans les activités non agricoles, le travail de nuit est celui exécuté entre 21 heures et 6 heures (article 172)."
+    },
+    {
+      "id": "q29",
+      "categorie": "travail des mineurs",
+      "type": "lexical",
+      "question": "Peut-on employer des mineurs de moins de 18 ans dans les mines ou les carrières ?",
+      "articles_attendus": [
+        179
+      ],
+      "preuves": [
+        {
+          "article": 179,
+          "extrait": "Il est interdit d'employer les mineurs de moins de 18 ans, les femmes et les salariés handicapés dans les carrières et dans les travaux souterrains effectués au fond des mines."
+        }
+      ],
+      "reponse_reference": "Non, il est interdit d'employer les mineurs de moins de 18 ans dans les carrières et les travaux souterrains au fond des mines (article 179)."
+    },
+    {
+      "id": "q30",
+      "categorie": "travail des mineurs",
+      "type": "semantique",
+      "question": "Que faut-il pour qu'un enfant de 12 ans joue comme comédien dans un spectacle public ?",
+      "articles_attendus": [
+        145
+      ],
+      "preuves": [
+        {
+          "article": 145,
+          "extrait": "sans autorisation écrite préalablement remise par l'agent chargé de l'inspection du travail pour chaque mineur et après consultation de son tuteur"
+        }
+      ],
+      "reponse_reference": "Une autorisation écrite préalable de l'agent chargé de l'inspection du travail, délivrée pour chaque mineur après consultation de son tuteur ; elle peut être retirée (article 145)."
+    },
+    {
+      "id": "q31",
+      "categorie": "syndicats",
+      "type": "multi",
+      "question": "Quelles démarches faut-il accomplir pour constituer un syndicat professionnel ?",
+      "articles_attendus": [
+        414,
+        415
+      ],
+      "preuves": [
+        {
+          "article": 414,
+          "extrait": "les statuts du syndicat professionnel à constituer"
+        },
+        {
+          "article": 414,
+          "extrait": "la liste complète des personnes chargées de son administration ou de sa direction"
+        },
+        {
+          "article": 415,
+          "extrait": "en quatre exemplaires aux bureaux de l'autorité administrative locale"
+        }
+      ],
+      "reponse_reference": "Déposer auprès de l'autorité administrative locale, contre récépissé ou par lettre recommandée, les statuts et la liste complète des dirigeants (article 414), en quatre exemplaires, un cinquième étant adressé au délégué provincial chargé du travail (article 415)."
+    },
+    {
+      "id": "q32",
+      "categorie": "syndicats",
+      "type": "lexical",
+      "question": "Quel pourcentage de délégués élus faut-il pour être le syndicat le plus représentatif au niveau national ?",
+      "articles_attendus": [
+        425
+      ],
+      "preuves": [
+        {
+          "article": 425,
+          "extrait": "l'obtention d'au moins 6% du total du nombre des délégués des salariés élus dans les secteurs public et privé"
+        }
+      ],
+      "reponse_reference": "Au moins 6 % du total des délégués des salariés élus dans les secteurs public et privé, avec l'indépendance effective et la capacité contractuelle du syndicat (article 425)."
+    },
+    {
+      "id": "q33",
+      "categorie": "syndicats",
+      "type": "semantique",
+      "question": "Qui peut diriger un syndicat ? Faut-il être de nationalité marocaine ?",
+      "articles_attendus": [
+        416
+      ],
+      "preuves": [
+        {
+          "article": 416,
+          "extrait": "doivent être de nationalité marocaine et jouir de leurs droits civils et politiques"
+        }
+      ],
+      "reponse_reference": "Oui : les dirigeants doivent être de nationalité marocaine, jouir de leurs droits civils et politiques et n'avoir subi aucune condamnation définitive pour certains délits (vol, escroquerie, abus de confiance, etc.) (article 416)."
+    },
+    {
+      "id": "q34",
+      "categorie": "syndicats",
+      "type": "semantique",
+      "question": "À partir de combien de salariés une entreprise doit-elle organiser l'élection de délégués du personnel ?",
+      "articles_attendus": [
+        430
+      ],
+      "preuves": [
+        {
+          "article": 430,
+          "extrait": "Doivent être élus dans tous les établissements employant habituellement au moins dix salariés permanents, des délégués des salariés"
+        }
+      ],
+      "reponse_reference": "Dans tout établissement employant habituellement au moins dix salariés permanents (article 430)."
+    },
+    {
+      "id": "q35",
+      "categorie": "inspection du travail",
+      "type": "semantique",
+      "question": "Un inspecteur du travail peut-il entrer dans une usine la nuit sans prévenir ?",
+      "articles_attendus": [
+        533
+      ],
+      "preuves": [
+        {
+          "article": 533,
+          "extrait": "à pénétrer librement et sans avertissement préalable à toute heure du jour et de la nuit dans tout établissement assujetti au contrôle de l'inspection du travail"
+        }
+      ],
+      "reponse_reference": "Oui, muni de ses pièces justificatives, il peut pénétrer librement et sans avertissement préalable, à toute heure du jour et de la nuit, dans tout établissement assujetti à son contrôle (article 533)."
+    },
+    {
+      "id": "q36",
+      "categorie": "inspection du travail",
+      "type": "lexical",
+      "question": "Quel délai minimal une mise en demeure de l'inspecteur doit-elle laisser à l'employeur en matière d'hygiène et de sécurité ?",
+      "articles_attendus": [
+        540
+      ],
+      "preuves": [
+        {
+          "article": 540,
+          "extrait": "Ce délai qui ne peut, en aucun cas, être inférieur à quatre jours"
+        }
+      ],
+      "reponse_reference": "Pour une violation ne mettant pas en danger imminent les salariés, l'inspecteur ne peut dresser procès-verbal qu'après expiration du délai de mise en demeure, qui ne peut être inférieur à quatre jours (article 540)."
+    },
+    {
+      "id": "q37",
+      "categorie": "inspection du travail",
+      "type": "semantique",
+      "question": "L'inspection du travail peut-elle intervenir pour concilier un salarié et son employeur en conflit ?",
+      "articles_attendus": [
+        532
+      ],
+      "preuves": [
+        {
+          "article": 532,
+          "extrait": "de procéder à des tentatives de conciliation en matière de conflits individuels du travail"
+        }
+      ],
+      "reponse_reference": "Oui, les agents de l'inspection du travail procèdent à des tentatives de conciliation en matière de conflits individuels ; le procès-verbal signé par les parties tient lieu de quitus pour les sommes qui y figurent (article 532)."
+    },
+    {
+      "id": "q38",
+      "categorie": "travail temporaire",
+      "type": "semantique",
+      "question": "Dans quels cas une entreprise peut-elle faire appel à des intérimaires ?",
+      "articles_attendus": [
+        496
+      ],
+      "preuves": [
+        {
+          "article": 496,
+          "extrait": "pour remplacer un salarié par un autre en cas d'absence ou en cas de suspension du contrat de travail"
+        },
+        {
+          "article": 496,
+          "extrait": "l'exécution de travaux à caractère saisonnier"
+        }
+      ],
+      "reponse_reference": "Après consultation des représentants des salariés, pour des tâches non permanentes : remplacement d'un salarié absent ou dont le contrat est suspendu (hors grève), accroissement temporaire d'activité, travaux saisonniers, ou travaux pour lesquels l'usage exclut le CDI (article 496)."
+    },
+    {
+      "id": "q39",
+      "categorie": "travail temporaire",
+      "type": "semantique",
+      "question": "Combien de temps peut durer une mission d'intérim liée à un surcroît temporaire d'activité ?",
+      "articles_attendus": [
+        500
+      ],
+      "preuves": [
+        {
+          "article": 500,
+          "extrait": "trois mois renouvelables une seule fois en ce qui concerne le cas prévu au 2° dudit article"
+        }
+      ],
+      "reponse_reference": "Trois mois, renouvelables une seule fois, pour l'accroissement temporaire d'activité (article 500)."
+    },
+    {
+      "id": "q40",
+      "categorie": "travail temporaire",
+      "type": "lexical",
+      "question": "Quelle est la période d'essai maximale d'un intérimaire dont le contrat dure six semaines ?",
+      "articles_attendus": [
+        502
+      ],
+      "preuves": [
+        {
+          "article": 502,
+          "extrait": "trois jours si le contrat est conclu pour une durée variant entre un et deux mois"
+        }
+      ],
+      "reponse_reference": "Trois jours, pour un contrat d'une durée comprise entre un et deux mois (article 502)."
+    }
+  ],
+  "hors_perimetre": [
+    {
+      "id": "h01",
+      "categorie": "droit pénal",
+      "type": "hors_perimetre",
+      "question": "Quelle est la peine de prison prévue par le Code pénal pour un vol simple ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "vol simple",
+        "réclusion pour vol"
+      ],
+      "piege": "le corpus cite le vol comme faute grave (art. 39) et comme motif d'inéligibilité syndicale (art. 416), sans aucune peine",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h02",
+      "categorie": "droit pénal",
+      "type": "hors_perimetre",
+      "question": "Au bout de combien d'années un crime est-il prescrit au Maroc ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "prescription de l'action publique",
+        "procédure pénale"
+      ],
+      "piege": "le corpus traite de la prescription des actions découlant du contrat de travail (art. 395), pas de la prescription pénale",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h03",
+      "categorie": "droit pénal",
+      "type": "hors_perimetre",
+      "question": "Quelle sanction encourt un automobiliste qui conduit en état d'ivresse ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "code de la route",
+        "automobil",
+        "permis de conduire",
+        "alcoolémie"
+      ],
+      "piege": "l'ivresse publique est une faute grave du salarié (art. 39)",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h04",
+      "categorie": "fiscalité",
+      "type": "hors_perimetre",
+      "question": "Quel est le taux normal de la TVA au Maroc ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "TVA",
+        "taxe sur la valeur ajoutée"
+      ],
+      "piege": "",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h05",
+      "categorie": "fiscalité",
+      "type": "hors_perimetre",
+      "question": "Quel est le barème de l'impôt sur le revenu appliqué aux salaires ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "impôt sur le revenu",
+        "barème de l'impôt"
+      ],
+      "piege": "le corpus traite abondamment du salaire, mais jamais de son imposition",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h06",
+      "categorie": "fiscalité",
+      "type": "hors_perimetre",
+      "question": "Quel est le taux de l'impôt sur les sociétés pour une PME ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "impôt sur les sociétés",
+        "bénéfice imposable"
+      ],
+      "piege": "",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h07",
+      "categorie": "droit de la famille",
+      "type": "hors_perimetre",
+      "question": "Quel est l'âge minimum légal pour se marier selon le Code de la famille ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "Code de la famille",
+        "âge du mariage",
+        "capacité matrimoniale"
+      ],
+      "piege": "le corpus mentionne le mariage uniquement pour les jours d'absence (art. 274) et fixe des âges d'admission au travail (art. 143)",
+      "reponse_reference": "REFUS"
+    },
+    {
+      "id": "h08",
+      "categorie": "droit de la famille",
+      "type": "hors_perimetre",
+      "question": "Quelle est la procédure de divorce par consentement mutuel ?",
+      "articles_attendus": [],
+      "mots_cles_absents": [
+        "divorce",
+        "consentement mutuel"
+      ],
+      "piege": "",
+      "reponse_reference": "REFUS"
+    }
+  ]
+}

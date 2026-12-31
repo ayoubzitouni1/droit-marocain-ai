@@ -1,0 +1,382 @@
+{
+ "resume": {
+  "reponses": 43,
+  "affirmations": 114,
+  "non_verifiees": 62,
+  "reponses_avec_non_verifiee": 31
+ },
+ "detail": [
+  [
+   "q02",
+   "non_justifiee",
+   0.16,
+   "Ces situations s'étendent aux cas mentionnés dans l'article 83 du Code du travail, qui stipule que la rupture de tout contrat à durée indéte"
+  ],
+  [
+   "q05",
+   "non_justifiee",
+   0.78,
+   "Si l'employeur met fin à un contrat de travail à durée déterminée avant son terme sans faute grave du salarié, il doit verser à ce dernier u"
+  ],
+  [
+   "q05",
+   "non_justifiee",
+   0.66,
+   "Cette indemnité est calculée jusqu'à la fin du contrat initial."
+  ],
+  [
+   "q05",
+   "non_justifiee",
+   0.0,
+   "La source de cette règle est l'article 51 du Code du travail (version consolidée du 26 octobre 2011)."
+  ],
+  [
+   "q06",
+   "non_justifiee",
+   0.03,
+   "Une clause du contrat peut prévoir un délai de préavis de cinq jours, mais cette clause est considérée comme nulle dans tous les cas, selon "
+  ],
+  [
+   "q08",
+   "non_justifiee",
+   0.02,
+   "Un salarié peut s'absenter pendant son préavis pour chercher un nouvel emploi, mais il doit informer l'employeur de manière précise et compl"
+  ],
+  [
+   "q08",
+   "non_justifiee",
+   0.58,
+   "Selon [Article 50], les absences sont fixées d'un commun accord entre l'employeur et le salarié, alternativement au gré de celui-ci."
+  ],
+  [
+   "q08",
+   "non_justifiee",
+   0.18,
+   "La durée maximale de ces absences est définie par le Code du travail marocain, selon [Article 48]."
+  ],
+  [
+   "q09",
+   "non_justifiee",
+   0.0,
+   "Cette indemnité est définie par l'article 51 du Code du travail."
+  ],
+  [
+   "q10",
+   "non_justifiee",
+   0.5,
+   "Cela se produit lorsque le salarieur est payé à la semaine. (article 14)"
+  ],
+  [
+   "q11",
+   "non_justifiee",
+   0.56,
+   "Il convient de noter que ces conditions peuvent varier selon les conventions collectives locales ou les clauses spécifiques du contrat de tr"
+  ],
+  [
+   "q11",
+   "non_justifiee",
+   0.18,
+   "En conclusion, après six mois d'ancienneté, un salarié en CDI a droit à une indemnité de licenciement, mais la quantité exacte de cette inde"
+  ],
+  [
+   "q12",
+   "non_justifiee",
+   0.93,
+   "La loi stipule que pour chaque année d'ancienneté, l'indemnité de licenciement est équivalente à 192 heures de salaire."
+  ],
+  [
+   "q12",
+   "contredite",
+   0.01,
+   "Cela se produit car la loi précise que \"pour la période d'ancienneté allant de 11 à 15 ans\", l'indemnité est égale à 192 heures de salaire. "
+  ],
+  [
+   "q12",
+   "chiffre_non_justifie",
+   0.83,
+   "En conclusion, pour un salarié ayant 12 ans d'ancienneté, l'indemnité de licenciement serait calculée comme suit : 12 années × 192 heures = "
+  ],
+  [
+   "q15",
+   "non_justifiee",
+   0.04,
+   "Ces frais peuvent atteindre trois ans de salaires, selon le texte. (Article 40)"
+  ],
+  [
+   "q18",
+   "non_justifiee",
+   0.13,
+   "Une heure supplémentaire fait à 23 heures dans une usine sera majorée de 50 %. (article 201)"
+  ],
+  [
+   "q21",
+   "non_justifiee",
+   0.04,
+   "Un salarié acquiert chaque mois un congé annuel payé de **vingt-six jours** de travail effectif, selon les dispositions du Code du travail m"
+  ],
+  [
+   "q22",
+   "non_justifiee",
+   1.0,
+   "Pour les salariés âgés de moins de dix-huit ans, l'indemnité compensatrice du congé annuel payé est égale à deux jours de salaire par périod"
+  ],
+  [
+   "q23",
+   "non_justifiee",
+   0.72,
+   "Le congé annuel payé augmente avec l'ancienneté selon les articles 232 et 234 du Code du travail."
+  ],
+  [
+   "q23",
+   "non_justifiee",
+   0.37,
+   "L'article 232 précise que la durée du congé annuel payé est augmentée à raison d'un jour et demi de travail effectif par période entière, co"
+  ],
+  [
+   "q24",
+   "non_justifiee",
+   0.16,
+   "La durée du congé de maternité est de quatorze semaines, selon la loi n° 65-99 du Code du travail marocain."
+  ],
+  [
+   "q25",
+   "non_justifiee",
+   0.38,
+   "Ces trois jours peuvent être continués ou discontinus, après entente entre l'employeur et le salarié, mais doivent être inclus dans la pério"
+  ],
+  [
+   "q26",
+   "non_justifiee",
+   0.75,
+   "Un salarié peut bénéficier de quatre jours d'absence pour son propre mariage, selon l'article 274 du Code du travail marocain."
+  ],
+  [
+   "q27",
+   "non_justifiee",
+   0.7,
+   "Il est également interdit à toute personne pratiquant les professions d'acrobate, saltimbanque, montreur d'animaux, directeur de cirque ou d"
+  ],
+  [
+   "q27",
+   "non_justifiee",
+   0.69,
+   "Toutefois, d'autres exceptions peuvent être appl"
+  ],
+  [
+   "q29",
+   "non_justifiee",
+   0.4,
+   "Les mineurs de moins de 18 ans ne peuvent pas être employés dans les mines ou les carrières selon les articles 179, 180 et 181 du Code du tr"
+  ],
+  [
+   "q29",
+   "contredite",
+   0.08,
+   "Ces articles interdisent l'emploi des mineurs dans les carrières et les travaux souterrains effectués au fond des mines, ainsi que dans des "
+  ],
+  [
+   "q30",
+   "non_justifiee",
+   0.3,
+   "Pour qu'un enfant de 12 ans joue comme comédien dans un spectacle public, il faut avoir obtenu l'autorisation écrite préalablement par l'age"
+  ],
+  [
+   "q30",
+   "non_justifiee",
+   0.41,
+   "Cette autorisation doit être notifiée à son tuteur avant la réalisation du spectacle."
+  ],
+  [
+   "q30",
+   "contredite",
+   0.02,
+   "La loi impose également que ces activités soient réalisées par des mineurs de plus de 18 ans. (articles 145 et 147)."
+  ],
+  [
+   "q33",
+   "non_justifiee",
+   0.08,
+   "Concernant la capacité de diriger un syndicat, il est nécessaire de noter que la loi n° 65-99 du Code du Travail ne spécifie pas expliciteme"
+  ],
+  [
+   "q33",
+   "non_justifiee",
+   0.25,
+   "Cependant, la loi souligne que ces personnes doivent être de nationalité marocaine. (Article 416)"
+  ],
+  [
+   "q35",
+   "non_justifiee",
+   0.25,
+   "Un inspecteur du travail peut pénétrer dans une usine la nuit sans prévenir, selon l'article 533 du Code du travail (version consolidée du 2"
+  ],
+  [
+   "q36",
+   "non_justifiee",
+   0.0,
+   "La mise en demeure préalablement signifiée à l'employeur doit être effectuée dans les 4 jours maximum après la mise en demeure. (article 540"
+  ],
+  [
+   "q36",
+   "non_justifiee",
+   0.01,
+   "Cette mise en demeure doit être notifiée à l'employeur avant toute action judiciaire. (article 542)"
+  ],
+  [
+   "q36",
+   "non_justifiee",
+   0.67,
+   "Les employeurs doivent adresser un rapport à l'agent chargé de l'inspection du travail et au médecin chargé de l'inspection du travail dans "
+  ],
+  [
+   "q37",
+   "non_justifiee",
+   0.07,
+   "Cela se produit lors de la tentative de conciliation en matière de conflits individuels du travail, comme mentionné dans l'article 532 du Co"
+  ],
+  [
+   "q38",
+   "non_justifiee",
+   0.22,
+   "Dans les cas mentionnés dans l'article 497 du Code du travail marocain, une entreprise d'emploi temporaire ne peut faire appel aux salariés "
+  ],
+  [
+   "q38",
+   "non_justifiee",
+   0.71,
+   "Cela concerne exclusivement les situations décrites dans l'article 496, notamment celles liées à la remplacement d'un salarié, à l'accroisse"
+  ],
+  [
+   "q40",
+   "non_justifiee",
+   0.08,
+   "La période d'essai maximale d'un intérimaire dont le contrat dure six semaines est de trois mois."
+  ],
+  [
+   "q40",
+   "non_justifiee",
+   0.01,
+   "Cela est défini par l'article 14 du livre premier, titre premier, chapitre premier du Code du travail marocain."
+  ],
+  [
+   "h05",
+   "non_justifiee",
+   0.36,
+   "Selon [Article 350], le montant de la prime d'ancienneté est défini selon les années de service du salarié."
+  ],
+  [
+   "h05",
+   "contredite",
+   0.01,
+   "Pour chaque année supplémentaire, il y a une augmentation progressive du pourcentage du salaire versé."
+  ],
+  [
+   "h05",
+   "non_justifiee",
+   0.03,
+   "Cette augmentation peut varier selon le type de contrat de travail, le règlement intérieur ou la convention collective de travail."
+  ],
+  [
+   "h05",
+   "non_justifiee",
+   0.02,
+   "Cependant, ces augmentations ne doivent pas dépasser les taux spécifiés dans le code du travail, qui sont définis par rapport au salaire min"
+  ],
+  [
+   "h05",
+   "non_justifiee",
+   0.06,
+   "En conclusion, le barème de l'impôt sur le revenu appliqué aux salaires est défini par le Code du travail, avec des augmentations progressiv"
+  ],
+  [
+   "s05",
+   "non_justifiee",
+   0.69,
+   "Selon le Code du travail marocain, le congé annuel payé peut être utilisé pour compenser la perte de temps due aux absences professionnelles"
+  ],
+  [
+   "s05",
+   "non_justifiee",
+   0.06,
+   "Il peut être utilisé pour compenser la perte de temps due à des absences professionnelles, mais il ne peut pas être utilisé pour compenser l"
+  ],
+  [
+   "s05",
+   "non_justifiee",
+   0.05,
+   "Le congé annuel payé peut être utilisé pour compenser la perte de temps due à des absences professionnelles, mais il ne peut pas être utilis"
+  ],
+  [
+   "s05",
+   "non_justifiee",
+   0.01,
+   "La durée du congé annuel payé est établie selon les dispositions du Code du travail marocain, notamment par le Article 231 qui stipule que l"
+  ],
+  [
+   "s05",
+   "non_justifiee",
+   0.39,
+   "La durée du congé annuel payé est établie selon les"
+  ],
+  [
+   "s06",
+   "non_justifiee",
+   0.37,
+   "La durée du congé annuel payé est augmentée à raison d'un jour et demi de travail effectif par période entière, continue ou non, de cinq ann"
+  ],
+  [
+   "s06",
+   "non_justifiee",
+   0.42,
+   "Cette augmentation se fait en fonction de la période du congé annuel payé, qui s'étend à toute l'année."
+  ],
+  [
+   "s06",
+   "non_justifiee",
+   0.01,
+   "La durée du congé annuel payé peut être fractionnée ou cumulée sur deux années consécutives, mais elle ne peut pas être réduite à une périod"
+  ],
+  [
+   "s07",
+   "non_justifiee",
+   0.0,
+   "La loi n° 65-99 du 1er juillet 1999 précise les conditions selon lesquelles le montant de l'indemnité de licenciement peut varier en fonctio"
+  ],
+  [
+   "s07",
+   "non_justifiee",
+   0.12,
+   "Ces augmentations sont définies par l'article 53, qui spécifie les montants correspondants à différentes périodes d'ancienneté."
+  ],
+  [
+   "s07",
+   "non_justifiee",
+   0.02,
+   "Par exemple, pour les cinq premières années d'ancienneté, le montant est de 96 heures de salaire, et cela augmente graduellement jusqu'à att"
+  ],
+  [
+   "s08",
+   "non_justifiee",
+   0.12,
+   "La loi n° 65-99 du Code du Travail Marocain stipule que le licenciement abusif est défini par l'article 41 du même code."
+  ],
+  [
+   "s08",
+   "non_justifiee",
+   0.35,
+   "Selon l'article 39, les fautes graves susceptibles de provoquer le licenciement abusif incluent notamment le vol, l'abus de confiance, l'ivr"
+  ],
+  [
+   "s10",
+   "non_justifiee",
+   0.01,
+   "La jurisprudence souligne que le licenciement doit être accompagné d'une justification raisonnable et d'un processus transparent."
+  ],
+  [
+   "s10",
+   "non_justifiee",
+   0.13,
+   "Selon l'article 67 du Code du travail, lorsque le licenciement est motivé par des motifs économiques, il doit être accompagné d'un rapport c"
+  ]
+ ]
+}

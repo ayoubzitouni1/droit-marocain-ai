@@ -1,0 +1,36 @@
+# Versions épinglées — mises à jour au fil des étapes.
+# torch n'est pas listé ici : Colab/Kaggle fournissent un torch CUDA ; en local,
+# installer torch==2.5.1 depuis https://download.pytorch.org/whl/cu121
+# Étape 1 — parsing
+pdfplumber==0.11.4
+# Étape 2 — indexation
+numpy==1.26.4
+rank-bm25==0.2.2
+snowballstemmer==2.2.0
+sentence-transformers==3.3.1
+transformers==4.46.3
+huggingface-hub==0.26.5
+chromadb==0.5.23
+# posthog>=6 casse le client télémétrie de chromadb 0.5.x (télémétrie désactivée de toute façon)
+posthog==5.4.0
+# Étape 5 — génération (API Groq/Gemini via requests ; repli local Qwen 4 bits)
+requests==2.34.2
+accelerate==1.2.1
+bitsandbytes==0.45.0
+# un venv créé par uv ne contient pas setuptools, dont l'import de bitsandbytes (via triton) a
+# besoin : sans lui, le 4 bits échoue (ModuleNotFoundError constaté sur Kaggle le 09/12/2026)
+setuptools==75.6.0
+# Étape 6 — évaluation RAGAS (juge via endpoint compatible OpenAI : Groq ou Gemini)
+# ragas 0.2.x exige la pile langchain 0.3.x (langchain 1.x casse ragas 0.2)
+ragas==0.2.15
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-community==0.3.31
+langchain-openai==0.3.35
+openai==2.54.0
+datasets==5.0.1
+pandas==2.3.3
+# langsmith (tiré par langchain) >=0.5 exige websockets>=15, incompatible avec gradio 5.9.1
+langsmith==0.4.4
+# Étape 7 — interface
+gradio==5.9.1

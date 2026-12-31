@@ -1,0 +1,274 @@
+{
+ "label": "qu_gen_fautes",
+ "env": {},
+ "generation": {
+  "generation__groq_openai_gpt-oss-120b__stream": {
+   "generator": [
+    "groq:openai/gpt-oss-120b"
+   ],
+   "runs": 1,
+   "n_par_execution": [
+    1
+   ],
+   "qualite": {
+    "citation_precision": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_precision_elargie": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_recall": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "refus_correct": null,
+    "refus_a_tort": {
+     "mean": 0,
+     "min": 0,
+     "max": 0
+    },
+    "recall@5_contexte": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "latence_s": {
+    "recherche": {
+     "n": 1,
+     "mean": 0.28,
+     "p50": 0.28,
+     "p95": 0.28,
+     "max": 0.28
+    },
+    "reranker": {
+     "n": 1,
+     "mean": 0.245,
+     "p50": 0.245,
+     "p95": 0.245,
+     "max": 0.245
+    },
+    "generation": {
+     "n": 1,
+     "mean": 152.454,
+     "p50": 152.454,
+     "p95": 152.454,
+     "max": 152.454
+    },
+    "generation_hors_attentes_quota": {
+     "n": 0
+    },
+    "total": {
+     "n": 1,
+     "mean": 152.735,
+     "p50": 152.735,
+     "p95": 152.735,
+     "max": 152.735
+    },
+    "premier_fragment": {
+     "n": 1,
+     "mean": 152.255,
+     "p50": 152.255,
+     "p95": 152.255,
+     "max": 152.255
+    },
+    "premier_fragment_depuis_question": {
+     "n": 0
+    }
+   },
+   "jetons": {
+    "prompt_tokens": {
+     "n": 1,
+     "mean": 1280,
+     "p50": 1280.0,
+     "p95": 1280.0,
+     "max": 1280
+    },
+    "completion_tokens": {
+     "n": 1,
+     "mean": 116,
+     "p50": 116.0,
+     "p95": 116.0,
+     "max": 116
+    },
+    "reasoning_tokens": {
+     "n": 1,
+     "mean": 23,
+     "p50": 23.0,
+     "p95": 23.0,
+     "max": 23
+    }
+   },
+   "serveur": {
+    "server_total_s": {
+     "n": 1,
+     "mean": 0.642414669,
+     "p50": 0.642414669,
+     "p95": 0.642414669,
+     "max": 0.642414669
+    },
+    "queue_s": {
+     "n": 1,
+     "mean": 0.22392767,
+     "p50": 0.22392767,
+     "p95": 0.22392767,
+     "max": 0.22392767
+    }
+   },
+   "jetons_par_s": {
+    "n": 0
+   },
+   "nouveaux_essais_quota": 3,
+   "longueur_reponse_car": {
+    "n": 1,
+    "mean": 339,
+    "p50": 339.0,
+    "p95": 339.0,
+    "max": 339
+   }
+  },
+  "generation__local_Qwen_Qwen2.5-7B-Instruct_4bit__stream": {
+   "generator": [
+    "local:Qwen/Qwen2.5-7B-Instruct:4bit"
+   ],
+   "runs": 1,
+   "n_par_execution": [
+    48
+   ],
+   "qualite": {
+    "citation_precision": {
+     "mean": 0.917,
+     "min": 0.917,
+     "max": 0.917
+    },
+    "citation_precision_elargie": {
+     "mean": 0.944,
+     "min": 0.944,
+     "max": 0.944
+    },
+    "citation_recall": {
+     "mean": 0.958,
+     "min": 0.958,
+     "max": 0.958
+    },
+    "refus_correct": {
+     "mean": 1,
+     "min": 1,
+     "max": 1
+    },
+    "refus_a_tort": {
+     "mean": 0.1,
+     "min": 0.1,
+     "max": 0.1
+    },
+    "recall@5_contexte": {
+     "mean": 0.963,
+     "min": 0.963,
+     "max": 0.963
+    }
+   },
+   "latence_s": {
+    "recherche": {
+     "n": 48,
+     "mean": 0.29602083333333334,
+     "p50": 0.288,
+     "p95": 0.32725,
+     "max": 0.645
+    },
+    "reranker": {
+     "n": 48,
+     "mean": 0.2607583333333333,
+     "p50": 0.25444999999999995,
+     "p95": 0.289475,
+     "max": 0.563
+    },
+    "generation": {
+     "n": 48,
+     "mean": 5.195833333333334,
+     "p50": 4.9079999999999995,
+     "p95": 7.90525,
+     "max": 17.763
+    },
+    "generation_hors_attentes_quota": {
+     "n": 48,
+     "mean": 5.195833333333334,
+     "p50": 4.9079999999999995,
+     "p95": 7.90525,
+     "max": 17.763
+    },
+    "total": {
+     "n": 48,
+     "mean": 5.491875,
+     "p50": 5.1899999999999995,
+     "p95": 8.17765,
+     "max": 18.039
+    },
+    "premier_fragment": {
+     "n": 48,
+     "mean": 1.4689791666666667,
+     "p50": 1.4295,
+     "p95": 1.7341499999999999,
+     "max": 2.68
+    },
+    "premier_fragment_depuis_question": {
+     "n": 48,
+     "mean": 1.765,
+     "p50": 1.702,
+     "p95": 2.0766,
+     "max": 2.958
+    }
+   },
+   "jetons": {
+    "prompt_tokens": {
+     "n": 48,
+     "mean": 1300.1875,
+     "p50": 1254.5,
+     "p95": 1635.9,
+     "max": 1743
+    },
+    "completion_tokens": {
+     "n": 48,
+     "mean": 53.833333333333336,
+     "p50": 48.5,
+     "p95": 91.6,
+     "max": 232
+    },
+    "reasoning_tokens": {
+     "n": 48,
+     "mean": 0,
+     "p50": 0.0,
+     "p95": 0.0,
+     "max": 0
+    }
+   },
+   "serveur": {
+    "server_total_s": {
+     "n": 0
+    },
+    "queue_s": {
+     "n": 0
+    }
+   },
+   "jetons_par_s": {
+    "n": 48,
+    "mean": 9.868445440810767,
+    "p50": 10.018960517510596,
+    "p95": 11.611346123953545,
+    "max": 13.060856837245959
+   },
+   "nouveaux_essais_quota": 0,
+   "longueur_reponse_car": {
+    "n": 48,
+    "mean": 197.97916666666666,
+    "p50": 167.5,
+    "p95": 347.15,
+    "max": 807
+   }
+  }
+ }
+}

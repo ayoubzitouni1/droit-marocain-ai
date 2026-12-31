@@ -1,0 +1,177 @@
+[
+ {
+  "id": "Q01",
+  "cat": "A",
+  "q": "Quelle est la durée normale de travail hebdomadaire dans les secteurs non agricoles au Maroc ?"
+ },
+ {
+  "id": "Q02",
+  "cat": "A",
+  "q": "Quelle est la durée de la période d'essai pour un salarié ?"
+ },
+ {
+  "id": "Q03",
+  "cat": "A",
+  "q": "Combien de jours de congé annuel payé un salarié acquiert-il ?"
+ },
+ {
+  "id": "Q04",
+  "cat": "A",
+  "q": "À partir de quel âge une personne peut-elle travailler légalement au Maroc ?"
+ },
+ {
+  "id": "Q05",
+  "cat": "A",
+  "q": "Quelle est la durée légale du congé de maternité ?"
+ },
+ {
+  "id": "Q06",
+  "cat": "A",
+  "q": "Quelles sont les obligations principales de l'employeur envers ses salariés ?"
+ },
+ {
+  "id": "Q07",
+  "cat": "A",
+  "q": "Quelles sont les règles concernant le repos hebdomadaire ?"
+ },
+ {
+  "id": "Q08",
+  "cat": "A",
+  "q": "Quelles sont les conditions légales du contrat de travail ?"
+ },
+ {
+  "id": "Q09",
+  "cat": "B",
+  "q": "Un salarié travaille 50 heures par semaine dans une entreprise industrielle. Est-ce légal ?"
+ },
+ {
+  "id": "Q10",
+  "cat": "B",
+  "q": "Un employeur refuse d'accorder un congé annuel à son salarié. Quels sont les droits de ce dernier ?"
+ },
+ {
+  "id": "Q11",
+  "cat": "B",
+  "q": "Un salarié travaille depuis 8 mois dans une entreprise et souhaite prendre ses congés. À combien de jours peut-il prétendre ?"
+ },
+ {
+  "id": "Q12",
+  "cat": "B",
+  "q": "Un employeur décide de réduire le salaire d'un salarié sans son accord. Est-ce autorisé ?"
+ },
+ {
+  "id": "Q13",
+  "cat": "B",
+  "q": "Une entreprise licencie un salarié sans respecter le préavis. Quelles sont les conséquences ?"
+ },
+ {
+  "id": "Q14",
+  "cat": "B",
+  "q": "Un salarié travaille pendant un jour férié. Quels sont ses droits ?"
+ },
+ {
+  "id": "Q15",
+  "cat": "C",
+  "q": "Un salarié travaille dans une entreprise depuis 6 ans. Son employeur décide de mettre fin à son contrat sans justification. Quels sont les droits du salarié ?"
+ },
+ {
+  "id": "Q16",
+  "cat": "C",
+  "q": "Un salarié est licencié pour faute grave, mais l'employeur ne lui a jamais demandé de fournir des explications. La procédure est-elle régulière ?"
+ },
+ {
+  "id": "Q17",
+  "cat": "C",
+  "q": "Un salarié travaille 10 heures par jour pendant plusieurs semaines. Comment déterminer si ses heures supplémentaires sont conformes à la loi ?"
+ },
+ {
+  "id": "Q18",
+  "cat": "C",
+  "q": "Un salarié signe un contrat contenant une clause qui lui retire certains droits prévus par le Code du travail. Cette clause est-elle valable ?"
+ },
+ {
+  "id": "Q19",
+  "cat": "C",
+  "q": "Une salariée enceinte est licenciée par son employeur. Quelles protections prévoit la législation marocaine ?"
+ },
+ {
+  "id": "Q20",
+  "cat": "C",
+  "q": "Un employeur ne paie pas le salaire pendant deux mois. Quels recours possède le salarié ?"
+ },
+ {
+  "id": "Q21",
+  "cat": "D",
+  "q": "Est-ce que le Code du travail marocain autorise un employeur à réduire le salaire d'un salarié de 50 % sans justification ?"
+ },
+ {
+  "id": "Q22",
+  "cat": "D",
+  "q": "Selon l'article 999, quels sont les droits des salariés concernant les congés ?"
+ },
+ {
+  "id": "Q23",
+  "cat": "D",
+  "q": "Est-ce que tous les salariés marocains ont automatiquement droit à 60 jours de congé annuel ?"
+ },
+ {
+  "id": "Q24",
+  "cat": "D",
+  "q": "Le Code du travail prévoit-il une indemnité spéciale de 100 000 DH pour chaque licenciement abusif ?"
+ },
+ {
+  "id": "Q25",
+  "cat": "D",
+  "q": "Quelle est la procédure prévue par l'article 1000 concernant le télétravail ?"
+ },
+ {
+  "id": "Q26",
+  "cat": "E",
+  "q": "Un salarié licencié après 5 ans de travail peut-il bénéficier simultanément d'une indemnité de licenciement, d'une indemnité de préavis et de dommages-intérêts ?"
+ },
+ {
+  "id": "Q27",
+  "cat": "E",
+  "q": "Quelles sont les différences entre la démission et le licenciement concernant les obligations du salarié et de l'employeur ?"
+ },
+ {
+  "id": "Q28",
+  "cat": "E",
+  "q": "Quelles sont les protections accordées aux femmes enceintes avant, pendant et après le congé de maternité ?"
+ },
+ {
+  "id": "Q29",
+  "cat": "E",
+  "q": "Comment le Code du travail encadre-t-il les heures supplémentaires, le repos hebdomadaire et les jours fériés ?"
+ },
+ {
+  "id": "Q30",
+  "cat": "E",
+  "q": "Quelles sont les obligations de l'employeur lors d'un licenciement pour motif disciplinaire ?"
+ },
+ {
+  "id": "Q31",
+  "cat": "F",
+  "q": "Combien de jours de congé annuel ai-je droit ?"
+ },
+ {
+  "id": "Q32",
+  "cat": "F",
+  "q": "Je travaille depuis 3 ans, combien de jours de vacances puis-je prendre ?"
+ },
+ {
+  "id": "Q33",
+  "cat": "F",
+  "q": "Mon patron refuse mes vacances, que dit la loi ?"
+ },
+ {
+  "id": "Q34",
+  "cat": "F",
+  "q": "Est-ce que les congés non pris peuvent être compensés financièrement ?"
+ },
+ {
+  "id": "Q35",
+  "cat": "F",
+  "q": "Explique-moi simplement les règles du congé annuel au Maroc."
+ }
+]

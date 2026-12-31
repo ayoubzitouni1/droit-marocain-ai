@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "description": "Cas signalés lors du test manuel de l'application du 13/12/2026 (Qwen2.5-1.5B local). Chaque article attendu a été vérifié en lisant son texte dans data/processed/articles.json. Jeu de suivi : il ne sert à régler aucun paramètre.",
+    "attendu": "perimetre=true : une réponse sourcée est attendue (articles_attendus) ; perimetre=false : un refus est attendu (motif_attendu indicatif)."
+  },
+  "cas": [
+    {"id": "s01", "question": "Quelle est la durée légale du travail ?", "perimetre": true, "articles_attendus": [184], "probleme": "refus à tort (réponse juste mais non citée)"},
+    {"id": "s02", "question": "quels sont les droits du salarié en cas de licenciement abusif ?", "perimetre": true, "articles_attendus": [41], "probleme": "refus à tort ; reranker 38 s"},
+    {"id": "s03", "question": "je suis enceinte combien de temps de congé", "perimetre": true, "articles_attendus": [152], "probleme": "article 152 non retrouvé"},
+    {"id": "s04", "question": "Quel est le préavis de démission et quelle indemnité de licenciement ?", "perimetre": true, "articles_attendus": [43, 52, 53], "probleme": "question double ; citations inventées"},
+    {"id": "s05", "question": "Combien de jours de congé annuel payé ?", "perimetre": true, "articles_attendus": [231], "probleme": "affirmation inventée avec une vraie citation"},
+    {"id": "s06", "question": "ما هي مدة العطلة السنوية المؤداة عنها الأجر؟", "perimetre": true, "articles_attendus": [231], "probleme": "répondue en français, chiffre clé absent"},
+    {"id": "s07", "question": "article 53", "perimetre": true, "articles_attendus": [53], "probleme": "consultation d'un article précis"},
+    {"id": "s08", "question": "licenciement abusif", "perimetre": true, "articles_attendus": [41], "probleme": "question courte ; reranker lent"},
+    {"id": "s09", "question": "comment on divorce au maroc ?", "perimetre": false, "motif_attendu": "hors_domaine", "probleme": "reranker 32 s"},
+    {"id": "s10", "question": "Que prévoit la jurisprudence sur le licenciement ?", "perimetre": false, "motif_attendu": "hors_corpus", "probleme": "source absente du corpus"},
+    {"id": "s11", "question": "c'est quoi le premier salaire un jeune diplômé ?", "perimetre": false, "motif_attendu": "score_retrieval", "probleme": "question du travail non traitée par le texte"}
+  ]
+}

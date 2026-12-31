@@ -1,0 +1,2458 @@
+{
+ "configs": {
+  "dense": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": false,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.2955,
+    "recall@5": 0.5227,
+    "recall@10": 0.5227,
+    "mrr@10": 0.4545,
+    "n": 22
+   },
+   "par_type": {
+    "nombre": {
+     "recall@1": 0.1429,
+     "recall@5": 0.4286,
+     "recall@10": 0.4286,
+     "mrr@10": 0.2857,
+     "n": 7
+    },
+    "ref_article": {
+     "recall@1": 0.125,
+     "recall@5": 0.25,
+     "recall@10": 0.25,
+     "mrr@10": 0.1875,
+     "n": 8
+    },
+    "terme": {
+     "recall@1": 0.6429,
+     "recall@5": 0.9286,
+     "recall@10": 0.9286,
+     "mrr@10": 0.9286,
+     "n": 7
+    }
+   },
+   "questions": [
+    {
+     "id": "k01",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      533,
+      543,
+      173,
+      548,
+      538,
+      51,
+      536,
+      547,
+      305,
+      58
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k02",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      335,
+      415,
+      429,
+      494,
+      515,
+      412,
+      422,
+      375,
+      411,
+      417
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k03",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      204,
+      173,
+      335,
+      194,
+      384,
+      149,
+      383,
+      178,
+      344,
+      256
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k04",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      40,
+      39,
+      293,
+      37,
+      459,
+      61,
+      361,
+      299,
+      165,
+      391
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k05",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      171,
+      166,
+      164,
+      165,
+      151,
+      169,
+      170,
+      146,
+      149,
+      176
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k06",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      500,
+      548,
+      547,
+      505,
+      462,
+      521,
+      507,
+      546,
+      336,
+      459
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k07",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      149,
+      142,
+      151,
+      384,
+      173,
+      230,
+      383,
+      203,
+      146,
+      391
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k08",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      528,
+      326,
+      521,
+      429,
+      336,
+      585,
+      516,
+      533,
+      261,
+      518
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k09",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      199,
+      184,
+      175,
+      53,
+      291,
+      176,
+      196,
+      174,
+      349,
+      558
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k10",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      156,
+      152,
+      161,
+      269,
+      238,
+      363,
+      154,
+      159,
+      165,
+      514
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k11",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      433,
+      456,
+      430,
+      458,
+      434,
+      448,
+      437,
+      460,
+      451,
+      438
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k12",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      238
+     ],
+     "top10": [
+      199,
+      197,
+      193,
+      189,
+      201,
+      188,
+      191,
+      192,
+      198,
+      190
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k13",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      49
+     ],
+     "top10": [
+      78,
+      49,
+      44,
+      178,
+      97,
+      47,
+      51,
+      45,
+      48,
+      12
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k14",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      272,
+      541,
+      502,
+      152,
+      49,
+      545,
+      341,
+      364,
+      560,
+      154
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k15",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      526,
+      60,
+      528,
+      527,
+      350,
+      353,
+      53,
+      355,
+      390,
+      354
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k16",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      187
+     ],
+     "top10": [
+      187,
+      248,
+      286,
+      208,
+      253,
+      222,
+      207,
+      223,
+      496,
+      192
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k17",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      40
+     ],
+     "top10": [
+      40,
+      41,
+      160,
+      155,
+      165,
+      9,
+      144,
+      169,
+      346,
+      59
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k18",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      492,
+      493
+     ],
+     "top10": [
+      492,
+      493,
+      477,
+      506,
+      481,
+      484,
+      478,
+      494,
+      480,
+      489
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k19",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      392
+     ],
+     "top10": [
+      392,
+      394,
+      393,
+      372,
+      264,
+      368,
+      508,
+      437,
+      207,
+      223
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k20",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      390
+     ],
+     "top10": [
+      366,
+      390,
+      544,
+      388,
+      369,
+      387,
+      375,
+      389,
+      379,
+      386
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k21",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      72,
+      78
+     ],
+     "top10": [
+      72,
+      513,
+      23,
+      28,
+      18,
+      26,
+      15,
+      160,
+      148,
+      538
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "k22",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      162,
+      165
+     ],
+     "top10": [
+      162,
+      161,
+      153,
+      165,
+      163,
+      182,
+      152,
+      156,
+      158,
+      285
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [],
+   "secondes": 1.0,
+   "secondes_par_requete": 0.05
+  },
+  "bm25": {
+   "config": {
+    "use_dense": false,
+    "use_bm25": true,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.8864,
+    "recall@5": 0.9773,
+    "recall@10": 1.0,
+    "mrr@10": 0.9773,
+    "n": 22
+   },
+   "par_type": {
+    "nombre": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "n": 7
+    },
+    "ref_article": {
+     "recall@1": 0.875,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.9375,
+     "n": 8
+    },
+    "terme": {
+     "recall@1": 0.7857,
+     "recall@5": 0.9286,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "n": 7
+    }
+   },
+   "questions": [
+    {
+     "id": "k01",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      58,
+      526,
+      78,
+      462,
+      278,
+      203,
+      380,
+      230,
+      296
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k02",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k03",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      203,
+      462,
+      278,
+      78,
+      380,
+      230,
+      296,
+      132,
+      361
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k04",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      35,
+      40,
+      13,
+      61,
+      293,
+      51,
+      37,
+      459,
+      33
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k05",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      16,
+      177,
+      147,
+      191,
+      586,
+      39,
+      462,
+      278,
+      203,
+      78
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k06",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      500,
+      391,
+      150,
+      129,
+      278,
+      381,
+      177,
+      183,
+      25,
+      216
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k07",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      143,
+      151
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k08",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      528,
+      526,
+      60,
+      462,
+      278,
+      203,
+      78,
+      380,
+      230,
+      296
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k09",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      201,
+      199,
+      197,
+      49,
+      349,
+      161,
+      365,
+      198,
+      228
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k10",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      14,
+      363,
+      502,
+      36,
+      231,
+      251,
+      493,
+      500,
+      238
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k11",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      433,
+      470,
+      462,
+      408,
+      201,
+      586,
+      36,
+      151,
+      6
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k12",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      238
+     ],
+     "top10": [
+      238,
+      191,
+      201,
+      199,
+      197,
+      49,
+      349,
+      161,
+      365,
+      184
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k13",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      49
+     ],
+     "top10": [
+      49,
+      43,
+      51,
+      144,
+      239,
+      44,
+      47,
+      158,
+      48,
+      97
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k14",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      55,
+      433,
+      49,
+      14,
+      13,
+      186,
+      154,
+      200,
+      438,
+      464
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k15",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      526,
+      528,
+      529,
+      365,
+      527,
+      350,
+      91,
+      75,
+      439,
+      214
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k16",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      187
+     ],
+     "top10": [
+      187,
+      248,
+      223,
+      208,
+      210,
+      222,
+      207,
+      195,
+      253,
+      113
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k17",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      40
+     ],
+     "top10": [
+      40
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k18",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      492,
+      493
+     ],
+     "top10": [
+      492,
+      493,
+      494,
+      146,
+      483,
+      506,
+      489,
+      478,
+      477,
+      480
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k19",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      392
+     ],
+     "top10": [
+      392,
+      394,
+      393,
+      586
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k20",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      390
+     ],
+     "top10": [
+      390,
+      388,
+      391,
+      389,
+      387,
+      586,
+      30,
+      580,
+      352,
+      487
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k21",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      72,
+      78
+     ],
+     "top10": [
+      72,
+      160,
+      271,
+      152,
+      31,
+      159,
+      28,
+      158,
+      513,
+      78
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k22",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      162,
+      165
+     ],
+     "top10": [
+      162,
+      165,
+      161,
+      576,
+      578,
+      580,
+      191,
+      575,
+      579,
+      577
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [],
+   "secondes": 0.0,
+   "secondes_par_requete": 0.0
+  },
+  "dense+bm25": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": true,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.4773,
+    "recall@5": 0.6591,
+    "recall@10": 0.8409,
+    "mrr@10": 0.6201,
+    "n": 22
+   },
+   "par_type": {
+    "nombre": {
+     "recall@1": 0.4286,
+     "recall@5": 0.4286,
+     "recall@10": 0.8571,
+     "mrr@10": 0.4776,
+     "n": 7
+    },
+    "ref_article": {
+     "recall@1": 0.25,
+     "recall@5": 0.625,
+     "recall@10": 0.75,
+     "mrr@10": 0.4125,
+     "n": 8
+    },
+    "terme": {
+     "recall@1": 0.7857,
+     "recall@5": 0.9286,
+     "recall@10": 0.9286,
+     "mrr@10": 1.0,
+     "n": 7
+    }
+   },
+   "questions": [
+    {
+     "id": "k01",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      58,
+      547,
+      462,
+      35,
+      203,
+      335,
+      230,
+      69,
+      256,
+      60
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0304,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k02",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      335,
+      425,
+      415,
+      429,
+      494,
+      515,
+      412,
+      422,
+      375,
+      411
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k03",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      178,
+      183,
+      335,
+      256,
+      203,
+      164,
+      303,
+      84,
+      585,
+      184
+     ],
+     "mrr@10": 0.1,
+     "top_score": 0.0282,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k04",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      40,
+      293,
+      61,
+      37,
+      459,
+      35,
+      51,
+      230,
+      335
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k05",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      462,
+      191,
+      177,
+      521,
+      178,
+      69,
+      150,
+      256,
+      84,
+      335
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0278,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k06",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      500,
+      391,
+      150,
+      462,
+      547,
+      375,
+      521,
+      177,
+      381,
+      230
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k07",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      151,
+      143,
+      149,
+      142,
+      384,
+      173,
+      230,
+      383,
+      203,
+      146
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.032,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k08",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      528,
+      521,
+      296,
+      278,
+      526,
+      462,
+      585,
+      230,
+      335,
+      547
+     ],
+     "mrr@10": 0.2,
+     "top_score": 0.0328,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k09",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      199,
+      349,
+      197,
+      53,
+      161,
+      196,
+      49,
+      174,
+      198
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k10",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      363,
+      14,
+      238,
+      231,
+      36,
+      502,
+      251,
+      161,
+      514,
+      269
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.031,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "k11",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      433,
+      462,
+      456,
+      434,
+      430,
+      460,
+      458,
+      448,
+      450,
+      425
+     ],
+     "mrr@10": 0.1,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k12",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      238
+     ],
+     "top10": [
+      199,
+      197,
+      201,
+      191,
+      189,
+      198,
+      193,
+      188,
+      184,
+      238
+     ],
+     "mrr@10": 0.1,
+     "top_score": 0.032,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k13",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      49
+     ],
+     "top10": [
+      49,
+      44,
+      51,
+      47,
+      97,
+      43,
+      48,
+      45,
+      13,
+      50
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k14",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      49,
+      154,
+      152,
+      502,
+      156,
+      438,
+      55,
+      153,
+      14,
+      200
+     ],
+     "mrr@10": 0.14285714285714285,
+     "top_score": 0.0313,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k15",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      526,
+      528,
+      527,
+      350,
+      60,
+      529,
+      53,
+      272,
+      438,
+      214
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k16",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      187
+     ],
+     "top10": [
+      187,
+      248,
+      208,
+      223,
+      222,
+      253,
+      207,
+      195,
+      210,
+      193
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k17",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      40
+     ],
+     "top10": [
+      40,
+      41,
+      160,
+      155,
+      165,
+      9,
+      144,
+      169,
+      346,
+      59
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k18",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      492,
+      493
+     ],
+     "top10": [
+      492,
+      493,
+      506,
+      494,
+      477,
+      478,
+      483,
+      489,
+      480,
+      481
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k19",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      392
+     ],
+     "top10": [
+      392,
+      394,
+      393,
+      372,
+      586,
+      264,
+      368,
+      508,
+      437,
+      207
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k20",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      390
+     ],
+     "top10": [
+      390,
+      388,
+      387,
+      389,
+      391,
+      366,
+      386,
+      41,
+      385,
+      365
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k21",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      72,
+      78
+     ],
+     "top10": [
+      72,
+      160,
+      513,
+      28,
+      31,
+      18,
+      483,
+      159,
+      158,
+      271
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "k22",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      162,
+      165
+     ],
+     "top10": [
+      162,
+      161,
+      165,
+      576,
+      578,
+      191,
+      580,
+      153,
+      163,
+      182
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [],
+   "secondes": 0.9,
+   "secondes_par_requete": 0.04
+  },
+  "dense+bm25+rerank": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": true,
+    "use_rerank": true,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.9318,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 1.0,
+    "n": 22
+   },
+   "par_type": {
+    "nombre": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "n": 7
+    },
+    "ref_article": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "n": 8
+    },
+    "terme": {
+     "recall@1": 0.7857,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "n": 7
+    }
+   },
+   "questions": [
+    {
+     "id": "k01",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      58,
+      526,
+      543,
+      78,
+      538,
+      536,
+      533,
+      51,
+      135
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9741,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k02",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      424,
+      494,
+      421,
+      418,
+      485,
+      25,
+      462,
+      422,
+      416
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.918,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k03",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      203,
+      181,
+      183,
+      194,
+      204,
+      164,
+      84,
+      384,
+      178
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9854,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k04",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      40,
+      293,
+      61,
+      459,
+      43,
+      13,
+      37,
+      159,
+      51
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9966,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k05",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      16,
+      166,
+      165,
+      521,
+      586,
+      169,
+      39,
+      191,
+      167,
+      136
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9697,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k06",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      500,
+      203,
+      177,
+      391,
+      216,
+      230,
+      129,
+      268,
+      381,
+      278
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.958,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k07",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      143,
+      151,
+      141,
+      142,
+      146,
+      135,
+      149,
+      164,
+      313,
+      243
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9307,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k08",
+     "type": "ref_article",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      526,
+      60,
+      528,
+      261,
+      326,
+      521,
+      516,
+      533,
+      216,
+      585
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9678,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k09",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      53,
+      199,
+      201,
+      49,
+      188,
+      238,
+      193,
+      172,
+      189
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9863,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k10",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      298,
+      159,
+      152,
+      161,
+      231,
+      589,
+      438,
+      14,
+      156
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.3928,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k11",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      433,
+      462,
+      451,
+      470,
+      460,
+      432,
+      437,
+      458,
+      444
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9224,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k12",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      238
+     ],
+     "top10": [
+      238,
+      193,
+      197,
+      190,
+      184,
+      203,
+      191,
+      201,
+      189,
+      199
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.8672,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k13",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      49
+     ],
+     "top10": [
+      49,
+      78,
+      239,
+      43,
+      13,
+      45,
+      178,
+      144,
+      44,
+      293
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.7622,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k14",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      55,
+      14,
+      541,
+      152,
+      156,
+      154,
+      153,
+      184,
+      186,
+      165
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9297,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k15",
+     "type": "nombre",
+     "categorie": "mots-clés",
+     "attendus": [
+      526
+     ],
+     "top10": [
+      526,
+      60,
+      353,
+      527,
+      528,
+      529,
+      586,
+      435,
+      355,
+      350
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9829,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k16",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      187
+     ],
+     "top10": [
+      187,
+      253,
+      248,
+      223,
+      208,
+      207,
+      210,
+      195,
+      222,
+      286
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.999,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k17",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      40
+     ],
+     "top10": [
+      40,
+      37,
+      9,
+      478,
+      39,
+      62,
+      563,
+      541,
+      41,
+      346
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.8105,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k18",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      492,
+      493
+     ],
+     "top10": [
+      492,
+      493,
+      494,
+      483,
+      146,
+      478,
+      477,
+      481,
+      506,
+      489
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9976,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k19",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      392
+     ],
+     "top10": [
+      392,
+      394,
+      586,
+      393,
+      248,
+      264,
+      253,
+      3,
+      367,
+      223
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.959,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k20",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      390
+     ],
+     "top10": [
+      390,
+      586,
+      389,
+      387,
+      388,
+      391,
+      352,
+      41,
+      30,
+      361
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.8921,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k21",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      72,
+      78
+     ],
+     "top10": [
+      72,
+      78,
+      160,
+      159,
+      28,
+      271,
+      158,
+      31,
+      152,
+      165
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9966,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "k22",
+     "type": "terme",
+     "categorie": "mots-clés",
+     "attendus": [
+      162,
+      165
+     ],
+     "top10": [
+      162,
+      165,
+      191,
+      161,
+      163,
+      153,
+      155,
+      182,
+      156,
+      154
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9888,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [],
+   "secondes": 404.1,
+   "secondes_par_requete": 18.37
+  }
+ },
+ "meta": {
+  "date_utc": "2026-12-09T18:44:47+00:00",
+  "questions_file": "data\\eval\\keyword_queries.json",
+  "n_in": 22,
+  "n_out": 0,
+  "index_manifest": {
+   "seed": 42,
+   "articles_sha256": "20b77c95d541bd6cd25ecabf0a391b8dc083e806e583f62a7423c24bb64adf7a",
+   "n_articles": 589,
+   "n_chunks": 604,
+   "chunks_sha256": "10f39eebf16896de88fc722cc0a6c9eb2c9da78e7ff6432ad107c21586ebca25",
+   "max_chunk_chars": 1500,
+   "articles_split": [
+    67,
+    79,
+    105,
+    335,
+    361,
+    375,
+    450,
+    462,
+    522,
+    524,
+    533,
+    586
+   ],
+   "bm25": {
+    "impl": "rank_bm25.BM25Okapi",
+    "k1": 1.5,
+    "b": 0.75,
+    "stem": true
+   },
+   "python": "3.10.0",
+   "dense": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "dim": 1024,
+    "normalized": true,
+    "hnsw": {
+     "hnsw:space": "cosine",
+     "hnsw:construction_ef": 200,
+     "hnsw:search_ef": 200,
+     "hnsw:M": 32,
+     "hnsw:num_threads": 1
+    },
+    "max_seq_length": 1024,
+    "device": "cuda",
+    "dtype": "float16",
+    "encode_seconds": 200.1,
+    "chroma_count": 604,
+    "versions": {
+     "chromadb": "0.5.23",
+     "torch": "2.5.1+cu121",
+     "sentence_transformers": "3.3.1"
+    }
+   }
+  },
+  "reranker": {
+   "model": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  },
+  "python": "3.10.0",
+  "torch": "2.5.1+cu121",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti",
+  "note": "retrieval déterministe : HNSW search_ef=200 ≈ recherche exacte, tri stable"
+ }
+}

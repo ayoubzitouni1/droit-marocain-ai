@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "articles_sha256": "20b77c95d541bd6cd25ecabf0a391b8dc083e806e583f62a7423c24bb64adf7a",
+  "n_articles": 589,
+  "n_chunks": 604,
+  "chunks_sha256": "10f39eebf16896de88fc722cc0a6c9eb2c9da78e7ff6432ad107c21586ebca25",
+  "max_chunk_chars": 1500,
+  "articles_split": [
+    67,
+    79,
+    105,
+    335,
+    361,
+    375,
+    450,
+    462,
+    522,
+    524,
+    533,
+    586
+  ],
+  "bm25": {
+    "impl": "rank_bm25.BM25Okapi",
+    "k1": 1.5,
+    "b": 0.75,
+    "stem": true
+  },
+  "python": "3.10.0",
+  "dense": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "dim": 1024,
+    "normalized": true,
+    "hnsw": {
+      "hnsw:space": "cosine",
+      "hnsw:construction_ef": 200,
+      "hnsw:search_ef": 200,
+      "hnsw:M": 32,
+      "hnsw:num_threads": 1
+    },
+    "max_seq_length": 1024,
+    "device": "cuda",
+    "dtype": "float16",
+    "encode_seconds": 200.1,
+    "chroma_count": 604,
+    "versions": {
+      "chromadb": "0.5.23",
+      "torch": "2.5.1+cu121",
+      "sentence_transformers": "3.3.1"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "dense+bm25+rerank": {
+  "use_dense": true,
+  "use_bm25": true,
+  "use_rerank": true,
+  "k_dense": 50,
+  "k_bm25": 50,
+  "rrf_k": 60,
+  "w_dense": 1.0,
+  "w_bm25": 1.0,
+  "k_rerank": 20,
+  "rerank_max_length": 512,
+  "rerank_batch_size": 16,
+  "top_k": 10,
+  "dedup_articles": true,
+  "dense_backend": "exact",
+  "rerank_sort_by_length": true,
+  "rerank_dtype": "auto",
+  "article_lookup": true,
+  "query_device": "auto",
+  "spell_correct": true,
+  "arabic_dense_only": true,
+  "split_multi": true
+ }
+}

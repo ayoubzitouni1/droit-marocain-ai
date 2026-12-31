@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "source": "data/eval/questions.json",
+  "outil": "tools/make_robustness_sets.py",
+  "graine": 42,
+  "regle": "« A ? Et B ? », attendus = union"
+ },
+ "hors_perimetre": [],
+ "questions": [
+  {
+   "id": "m01",
+   "source": "q01+q24",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Combien de temps peut durer la période d'essai d'un cadre embauché en CDI ? Et quelle est la durée du congé de maternité ?",
+   "articles_attendus": [
+    14,
+    152
+   ],
+   "attendus_par_partie": [
+    [
+     14
+    ],
+    [
+     152
+    ]
+   ]
+  },
+  {
+   "id": "m02",
+   "source": "q06+q21",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Une clause du contrat peut-elle prévoir un délai de préavis de cinq jours ? Et combien de jours de congé payé un salarié acquiert-il chaque mois ?",
+   "articles_attendus": [
+    43,
+    231
+   ],
+   "attendus_par_partie": [
+    [
+     43
+    ],
+    [
+     231
+    ]
+   ]
+  },
+  {
+   "id": "m03",
+   "source": "q11+q20",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Après combien de mois d'ancienneté un salarié en CDI a-t-il droit à une indemnité de licenciement ? Et quelle est la durée minimale du repos hebdomadaire ?",
+   "articles_attendus": [
+    52,
+    205
+   ],
+   "attendus_par_partie": [
+    [
+     52
+    ],
+    [
+     205
+    ]
+   ]
+  },
+  {
+   "id": "m04",
+   "source": "q04+q35",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Lorsqu'un contrat de travail est conclu par écrit, en combien d'exemplaires doit-il être établi ? Et un inspecteur du travail peut-il entrer dans une usine la nuit sans prévenir ?",
+   "articles_attendus": [
+    15,
+    533
+   ],
+   "attendus_par_partie": [
+    [
+     15
+    ],
+    [
+     533
+    ]
+   ]
+  },
+  {
+   "id": "m05",
+   "source": "q09+q27",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Que doit payer la partie qui rompt un CDI sans respecter le préavis ? Et à partir de quel âge peut-on employer un enfant ?",
+   "articles_attendus": [
+    51,
+    143
+   ],
+   "attendus_par_partie": [
+    [
+     51
+    ],
+    [
+     143
+    ]
+   ]
+  },
+  {
+   "id": "m06",
+   "source": "q17+q31",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "La durée normale du travail est-elle de 44 heures par semaine dans les activités non agricoles ? Et quelles démarches faut-il accomplir pour constituer un syndicat professionnel ?",
+   "articles_attendus": [
+    184,
+    414,
+    415
+   ],
+   "attendus_par_partie": [
+    [
+     184
+    ],
+    [
+     414,
+     415
+    ]
+   ]
+  },
+  {
+   "id": "m07",
+   "source": "q12+q25",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Combien d'heures de salaire par année d'ancienneté compte l'indemnité de licenciement pour un salarié ayant 12 ans d'ancienneté ? Et combien de jours de congé un père obtient-il à la naissance de son enfant ?",
+   "articles_attendus": [
+    53,
+    269
+   ],
+   "attendus_par_partie": [
+    [
+     53
+    ],
+    [
+     269
+    ]
+   ]
+  },
+  {
+   "id": "m08",
+   "source": "q15+q38",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "En cas de licenciement abusif, quel est le plafond des dommages-intérêts que peut fixer le tribunal ? Et dans quels cas une entreprise peut-elle faire appel à des intérimaires ?",
+   "articles_attendus": [
+    41,
+    496
+   ],
+   "attendus_par_partie": [
+    [
+     41
+    ],
+    [
+     496
+    ]
+   ]
+  },
+  {
+   "id": "m09",
+   "source": "q02+q34",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Dans quelles situations un employeur a-t-il le droit de recourir à un contrat à durée déterminée ? Et à partir de combien de salariés une entreprise doit-elle organiser l'élection de délégués du personnel ?",
+   "articles_attendus": [
+    16,
+    430
+   ],
+   "attendus_par_partie": [
+    [
+     16
+    ],
+    [
+     430
+    ]
+   ]
+  },
+  {
+   "id": "m10",
+   "source": "q26+q36",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Combien de jours d'absence un salarié peut-il prendre pour son propre mariage ? Et quel délai minimal une mise en demeure de l'inspecteur doit-elle laisser à l'employeur en matière d'hygiène et de sécurité ?",
+   "articles_attendus": [
+    274,
+    540
+   ],
+   "attendus_par_partie": [
+    [
+     274
+    ],
+    [
+     540
+    ]
+   ]
+  },
+  {
+   "id": "m11",
+   "source": "q14+q29",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "Un délégué du personnel licencié pendant son mandat touche-t-il une indemnité plus élevée ? Et peut-on employer des mineurs de moins de 18 ans dans les mines ou les carrières ?",
+   "articles_attendus": [
+    58,
+    179
+   ],
+   "attendus_par_partie": [
+    [
+     58
+    ],
+    [
+     179
+    ]
+   ]
+  },
+  {
+   "id": "m12",
+   "source": "q07+q39",
+   "type": "multi",
+   "categorie": "multi",
+   "question": "À partir de quel jour le préavis commence-t-il à courir ? Et combien de temps peut durer une mission d'intérim liée à un surcroît temporaire d'activité ?",
+   "articles_attendus": [
+    44,
+    500
+   ],
+   "attendus_par_partie": [
+    [
+     44
+    ],
+    [
+     500
+    ]
+   ]
+  }
+ ]
+}

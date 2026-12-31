@@ -1,0 +1,4674 @@
+{
+ "configs": {
+  "dense": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": false,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.775,
+    "recall@5": 0.9875,
+    "recall@10": 0.9875,
+    "mrr@10": 0.8883,
+    "n": 40
+   },
+   "par_type": {
+    "lexical": {
+     "recall@1": 0.75,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.875,
+     "n": 12
+    },
+    "multi": {
+     "recall@1": 0.5,
+     "recall@5": 0.75,
+     "recall@10": 0.75,
+     "mrr@10": 1.0,
+     "n": 2
+    },
+    "semantique": {
+     "recall@1": 0.8077,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.8859,
+     "n": 26
+    }
+   },
+   "questions": [
+    {
+     "id": "q01",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      14
+     ],
+     "top10": [
+      14,
+      502,
+      13,
+      500,
+      52,
+      190,
+      438,
+      17,
+      154,
+      481
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      16,
+      83,
+      17,
+      33,
+      34,
+      185,
+      186,
+      233,
+      52,
+      32
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      17
+     ],
+     "top10": [
+      17,
+      508,
+      138,
+      481,
+      498,
+      500,
+      162,
+      511,
+      14,
+      516
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "lexical",
+     "categorie": "contrat de travail",
+     "attendus": [
+      15
+     ],
+     "top10": [
+      15,
+      80,
+      18,
+      16,
+      104,
+      24,
+      26,
+      74,
+      501,
+      72
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      33
+     ],
+     "top10": [
+      301,
+      83,
+      33,
+      37,
+      42,
+      255,
+      82,
+      52,
+      12,
+      544
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "lexical",
+     "categorie": "préavis",
+     "attendus": [
+      43
+     ],
+     "top10": [
+      44,
+      43,
+      51,
+      45,
+      47,
+      80,
+      97,
+      13,
+      49,
+      48
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q07",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      44
+     ],
+     "top10": [
+      44,
+      13,
+      47,
+      45,
+      97,
+      50,
+      43,
+      51,
+      48,
+      255
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "multi",
+     "categorie": "préavis",
+     "attendus": [
+      48,
+      49
+     ],
+     "top10": [
+      49,
+      48,
+      50,
+      13,
+      45,
+      271,
+      157,
+      272,
+      156,
+      274
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      51
+     ],
+     "top10": [
+      255,
+      51,
+      82,
+      43,
+      78,
+      83,
+      13,
+      84,
+      129,
+      132
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      13
+     ],
+     "top10": [
+      13,
+      14,
+      48,
+      47,
+      502,
+      82,
+      49,
+      45,
+      327,
+      51
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      52
+     ],
+     "top10": [
+      53,
+      52,
+      55,
+      251,
+      60,
+      58,
+      270,
+      13,
+      59,
+      253
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      12,
+      55,
+      351,
+      353,
+      52,
+      350,
+      253,
+      268,
+      365
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      55,
+      53,
+      57,
+      56,
+      351,
+      52,
+      301,
+      382,
+      251,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      58
+     ],
+     "top10": [
+      58,
+      85,
+      459,
+      83,
+      82,
+      435,
+      84,
+      264,
+      53,
+      458
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      59,
+      53,
+      55,
+      70,
+      56,
+      84,
+      12,
+      82,
+      58
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      271,
+      39,
+      40,
+      49,
+      272,
+      274,
+      37,
+      293,
+      277,
+      175
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "lexical",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      349,
+      201,
+      185,
+      199,
+      367,
+      188,
+      238,
+      200,
+      190
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      199,
+      202,
+      197,
+      203,
+      230,
+      198,
+      196,
+      200,
+      184
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      216,
+      202,
+      197,
+      200,
+      225,
+      224,
+      215,
+      210,
+      199
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      205
+     ],
+     "top10": [
+      215,
+      205,
+      214,
+      216,
+      213,
+      206,
+      211,
+      212,
+      210,
+      208
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q21",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      231,
+      238,
+      251,
+      253,
+      240,
+      269,
+      232,
+      245,
+      270,
+      252
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q22",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      231,
+      253,
+      240,
+      191,
+      251,
+      245,
+      269,
+      264,
+      261,
+      270
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q23",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      232
+     ],
+     "top10": [
+      232,
+      234,
+      235,
+      253,
+      259,
+      240,
+      251,
+      350,
+      244,
+      245
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q24",
+     "type": "lexical",
+     "categorie": "congés",
+     "attendus": [
+      152
+     ],
+     "top10": [
+      152,
+      156,
+      154,
+      269,
+      161,
+      274,
+      270,
+      238,
+      153,
+      240
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q25",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      269
+     ],
+     "top10": [
+      269,
+      270,
+      156,
+      274,
+      152,
+      161,
+      231,
+      240,
+      154,
+      232
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q26",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      274
+     ],
+     "top10": [
+      274,
+      276,
+      271,
+      514,
+      49,
+      269,
+      156,
+      277,
+      272,
+      270
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      143,
+      145,
+      147,
+      162,
+      586,
+      527,
+      156,
+      148,
+      180,
+      146
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q28",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      172
+     ],
+     "top10": [
+      172,
+      177,
+      174,
+      143,
+      191,
+      145,
+      147,
+      176,
+      175,
+      195
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "lexical",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      179
+     ],
+     "top10": [
+      179,
+      180,
+      143,
+      147,
+      181,
+      183,
+      172,
+      145,
+      176,
+      526
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q30",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      145
+     ],
+     "top10": [
+      145,
+      147,
+      146,
+      492,
+      143,
+      148,
+      162,
+      144,
+      149,
+      493
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "categorie": "syndicats",
+     "attendus": [
+      414,
+      415
+     ],
+     "top10": [
+      414,
+      398,
+      408,
+      410,
+      402,
+      426,
+      399,
+      400,
+      396,
+      401
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "q32",
+     "type": "lexical",
+     "categorie": "syndicats",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      470,
+      430,
+      433,
+      450,
+      448,
+      473,
+      437,
+      434,
+      423
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q33",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      416
+     ],
+     "top10": [
+      416,
+      439,
+      512,
+      513,
+      425,
+      398,
+      397,
+      470,
+      428,
+      414
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q34",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      430
+     ],
+     "top10": [
+      433,
+      430,
+      434,
+      447,
+      456,
+      437,
+      451,
+      431,
+      448,
+      458
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q35",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      533
+     ],
+     "top10": [
+      533,
+      540,
+      542,
+      172,
+      534,
+      178,
+      175,
+      173,
+      531,
+      195
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q36",
+     "type": "lexical",
+     "categorie": "inspection du travail",
+     "attendus": [
+      540
+     ],
+     "top10": [
+      540,
+      542,
+      541,
+      341,
+      300,
+      536,
+      342,
+      538,
+      306,
+      281
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q37",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      532
+     ],
+     "top10": [
+      552,
+      551,
+      553,
+      556,
+      532,
+      41,
+      561,
+      567,
+      555,
+      554
+     ],
+     "mrr@10": 0.2,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q38",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      496
+     ],
+     "top10": [
+      496,
+      497,
+      499,
+      498,
+      495,
+      508,
+      503,
+      504,
+      501,
+      500
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q39",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      500,
+      502,
+      496,
+      189,
+      190,
+      49,
+      188,
+      192,
+      514,
+      14
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q40",
+     "type": "lexical",
+     "categorie": "travail temporaire",
+     "attendus": [
+      502
+     ],
+     "top10": [
+      502,
+      14,
+      500,
+      13,
+      514,
+      190,
+      501,
+      251,
+      82,
+      52
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [
+    {
+     "id": "h01",
+     "categorie": "droit pénal",
+     "top5": [
+      268,
+      151,
+      297,
+      296,
+      278
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h02",
+     "categorie": "droit pénal",
+     "top5": [
+      151,
+      514,
+      298,
+      515,
+      429
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h03",
+     "categorie": "droit pénal",
+     "top5": [
+      268,
+      12,
+      335,
+      548,
+      546
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h04",
+     "categorie": "fiscalité",
+     "top5": [
+      515,
+      375,
+      303,
+      362,
+      474
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h05",
+     "categorie": "fiscalité",
+     "top5": [
+      387,
+      375,
+      389,
+      386,
+      230
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h06",
+     "categorie": "fiscalité",
+     "top5": [
+      474,
+      428,
+      427,
+      469,
+      335
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h07",
+     "categorie": "droit de la famille",
+     "top5": [
+      143,
+      147,
+      148,
+      145,
+      527
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h08",
+     "categorie": "droit de la famille",
+     "top5": [
+      41,
+      13,
+      274,
+      76,
+      563
+     ],
+     "top_score": 0.0164
+    }
+   ],
+   "secondes": 2.9,
+   "secondes_par_requete": 0.06
+  },
+  "bm25": {
+   "config": {
+    "use_dense": false,
+    "use_bm25": true,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.5375,
+    "recall@5": 0.8375,
+    "recall@10": 0.8875,
+    "mrr@10": 0.6724,
+    "n": 40
+   },
+   "par_type": {
+    "lexical": {
+     "recall@1": 0.6667,
+     "recall@5": 0.9167,
+     "recall@10": 1.0,
+     "mrr@10": 0.7801,
+     "n": 12
+    },
+    "multi": {
+     "recall@1": 0.25,
+     "recall@5": 0.75,
+     "recall@10": 0.75,
+     "mrr@10": 0.75,
+     "n": 2
+    },
+    "semantique": {
+     "recall@1": 0.5,
+     "recall@5": 0.8077,
+     "recall@10": 0.8462,
+     "mrr@10": 0.6167,
+     "n": 26
+    }
+   },
+   "questions": [
+    {
+     "id": "q01",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      14
+     ],
+     "top10": [
+      14,
+      13,
+      161,
+      347,
+      501,
+      502,
+      159,
+      80,
+      244,
+      456
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      83,
+      52,
+      16,
+      19,
+      41,
+      17,
+      33,
+      9,
+      233,
+      577
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      17
+     ],
+     "top10": [
+      17,
+      456,
+      19,
+      42,
+      410,
+      135,
+      234,
+      536,
+      209,
+      190
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "lexical",
+     "categorie": "contrat de travail",
+     "attendus": [
+      15
+     ],
+     "top10": [
+      15,
+      104,
+      17,
+      18,
+      46,
+      16,
+      133,
+      130,
+      74,
+      86
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      33
+     ],
+     "top10": [
+      13,
+      33,
+      61,
+      51,
+      157,
+      40,
+      459,
+      301,
+      293,
+      39
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "lexical",
+     "categorie": "préavis",
+     "attendus": [
+      43
+     ],
+     "top10": [
+      43,
+      13,
+      34,
+      502,
+      44,
+      51,
+      81,
+      47,
+      350,
+      48
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q07",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      44
+     ],
+     "top10": [
+      44,
+      97,
+      48,
+      43,
+      13,
+      51,
+      82,
+      200,
+      79,
+      227
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "multi",
+     "categorie": "préavis",
+     "attendus": [
+      48,
+      49
+     ],
+     "top10": [
+      50,
+      49,
+      48,
+      158,
+      13,
+      161,
+      189,
+      47,
+      45,
+      42
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      51
+     ],
+     "top10": [
+      255,
+      158,
+      51,
+      43,
+      13,
+      157,
+      97,
+      47,
+      361,
+      80
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      13
+     ],
+     "top10": [
+      13,
+      14,
+      327,
+      82,
+      154,
+      43,
+      247,
+      48,
+      47,
+      159
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      52
+     ],
+     "top10": [
+      53,
+      52,
+      251,
+      234,
+      252,
+      71,
+      57,
+      350,
+      351,
+      231
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      350,
+      351,
+      353,
+      382,
+      355,
+      71,
+      57,
+      384,
+      354
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      56,
+      351,
+      55,
+      52,
+      389,
+      53,
+      57,
+      358,
+      382,
+      239
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      58
+     ],
+     "top10": [
+      58,
+      301,
+      458,
+      435,
+      434,
+      436,
+      270,
+      61,
+      13,
+      452
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      59,
+      61,
+      70,
+      33,
+      82,
+      301,
+      293,
+      543,
+      64
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      13,
+      35,
+      40,
+      293,
+      43,
+      51,
+      61,
+      37,
+      459
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "lexical",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      201,
+      349,
+      238,
+      367,
+      200,
+      172,
+      358,
+      203,
+      197
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      199,
+      201,
+      197,
+      198,
+      202,
+      200,
+      196,
+      369,
+      203,
+      36
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      197,
+      227,
+      200,
+      199,
+      210,
+      203,
+      205,
+      206,
+      5
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      205
+     ],
+     "top10": [
+      206,
+      215,
+      205,
+      213,
+      216,
+      210,
+      214,
+      201,
+      227,
+      211
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q21",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      238,
+      269,
+      231,
+      252,
+      251,
+      253,
+      377,
+      235,
+      244,
+      240
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q22",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      231,
+      249,
+      234,
+      257,
+      264,
+      251,
+      246,
+      242,
+      244,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q23",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      232
+     ],
+     "top10": [
+      232,
+      259,
+      234,
+      254,
+      265,
+      247,
+      245,
+      154,
+      235,
+      251
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q24",
+     "type": "lexical",
+     "categorie": "congés",
+     "attendus": [
+      152
+     ],
+     "top10": [
+      254,
+      247,
+      273,
+      152,
+      156,
+      154,
+      235,
+      241,
+      232,
+      234
+     ],
+     "mrr@10": 0.25,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q25",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      269
+     ],
+     "top10": [
+      269,
+      276,
+      274,
+      270,
+      156,
+      278,
+      586,
+      235,
+      236,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q26",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      274
+     ],
+     "top10": [
+      274,
+      276,
+      271,
+      459,
+      272,
+      123,
+      538,
+      461,
+      419,
+      37
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      156,
+      162,
+      450,
+      586,
+      274,
+      526,
+      116,
+      147,
+      48,
+      498
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q28",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      172
+     ],
+     "top10": [
+      172,
+      174,
+      175,
+      176,
+      199,
+      6,
+      177,
+      53,
+      79,
+      264
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "lexical",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      179
+     ],
+     "top10": [
+      179,
+      183,
+      180,
+      147,
+      145,
+      181,
+      526,
+      327,
+      214,
+      294
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q30",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      145
+     ],
+     "top10": [
+      145,
+      40,
+      162,
+      492,
+      274,
+      39,
+      13,
+      327,
+      76,
+      161
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "categorie": "syndicats",
+     "attendus": [
+      414,
+      415
+     ],
+     "top10": [
+      414,
+      421,
+      403,
+      420,
+      417,
+      418,
+      410,
+      398,
+      396,
+      419
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "q32",
+     "type": "lexical",
+     "categorie": "syndicats",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      95,
+      450,
+      473,
+      434,
+      465,
+      96,
+      396,
+      430,
+      419
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q33",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      416
+     ],
+     "top10": [
+      416,
+      439,
+      492,
+      459,
+      13,
+      61,
+      513,
+      512,
+      40,
+      159
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0164,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q34",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      430
+     ],
+     "top10": [
+      437,
+      451,
+      450,
+      462,
+      447,
+      463,
+      452,
+      453,
+      448,
+      434
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q35",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      533
+     ],
+     "top10": [
+      176,
+      174,
+      177,
+      175,
+      172,
+      192,
+      530,
+      369,
+      173,
+      178
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q36",
+     "type": "lexical",
+     "categorie": "inspection du travail",
+     "attendus": [
+      540
+     ],
+     "top10": [
+      542,
+      540,
+      325,
+      536,
+      541,
+      313,
+      300,
+      323,
+      337,
+      342
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q37",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      532
+     ],
+     "top10": [
+      552,
+      551,
+      556,
+      561,
+      532,
+      558,
+      565,
+      562,
+      560,
+      567
+     ],
+     "mrr@10": 0.2,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q38",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      496
+     ],
+     "top10": [
+      319,
+      102,
+      497,
+      499,
+      271,
+      496,
+      176,
+      558,
+      543,
+      561
+     ],
+     "mrr@10": 0.16666666666666666,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q39",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      498,
+      347,
+      456,
+      212,
+      1,
+      495,
+      161,
+      508,
+      124,
+      506
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q40",
+     "type": "lexical",
+     "categorie": "travail temporaire",
+     "attendus": [
+      502
+     ],
+     "top10": [
+      14,
+      13,
+      49,
+      154,
+      165,
+      159,
+      80,
+      52,
+      502,
+      327
+     ],
+     "mrr@10": 0.1111111111111111,
+     "top_score": 0.0164,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [
+    {
+     "id": "h01",
+     "categorie": "droit pénal",
+     "top5": [
+      531,
+      76,
+      77,
+      300,
+      481
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h02",
+     "categorie": "droit pénal",
+     "top5": [
+      520,
+      438,
+      519,
+      184,
+      492
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h03",
+     "categorie": "droit pénal",
+     "top5": [
+      38,
+      424,
+      37,
+      1,
+      422
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h04",
+     "categorie": "fiscalité",
+     "top5": [
+      348,
+      79,
+      203,
+      520,
+      493
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h05",
+     "categorie": "fiscalité",
+     "top5": [
+      4,
+      76,
+      358,
+      388,
+      385
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h06",
+     "categorie": "fiscalité",
+     "top5": [
+      410,
+      1,
+      79,
+      493,
+      387
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h07",
+     "categorie": "droit de la famille",
+     "top5": [
+      387,
+      357,
+      345,
+      360,
+      356
+     ],
+     "top_score": 0.0164
+    },
+    {
+     "id": "h08",
+     "categorie": "droit de la famille",
+     "top5": [
+      29,
+      11,
+      450,
+      421,
+      15
+     ],
+     "top_score": 0.0164
+    }
+   ],
+   "secondes": 0.1,
+   "secondes_par_requete": 0.0
+  },
+  "dense+bm25": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": true,
+    "use_rerank": false,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.65,
+    "recall@5": 0.9125,
+    "recall@10": 0.9375,
+    "mrr@10": 0.7863,
+    "n": 40
+   },
+   "par_type": {
+    "lexical": {
+     "recall@1": 0.8333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.9028,
+     "n": 12
+    },
+    "multi": {
+     "recall@1": 0.5,
+     "recall@5": 0.75,
+     "recall@10": 0.75,
+     "mrr@10": 1.0,
+     "n": 2
+    },
+    "semantique": {
+     "recall@1": 0.5769,
+     "recall@5": 0.8846,
+     "recall@10": 0.9231,
+     "mrr@10": 0.716,
+     "n": 26
+    }
+   },
+   "questions": [
+    {
+     "id": "q01",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      14
+     ],
+     "top10": [
+      14,
+      13,
+      502,
+      501,
+      80,
+      82,
+      17,
+      456,
+      185,
+      327
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      83,
+      16,
+      17,
+      52,
+      33,
+      233,
+      19,
+      119,
+      42,
+      46
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      17
+     ],
+     "top10": [
+      17,
+      190,
+      209,
+      19,
+      456,
+      136,
+      135,
+      514,
+      495,
+      509
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "lexical",
+     "categorie": "contrat de travail",
+     "attendus": [
+      15
+     ],
+     "top10": [
+      15,
+      104,
+      18,
+      16,
+      17,
+      80,
+      74,
+      133,
+      86,
+      26
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      33
+     ],
+     "top10": [
+      33,
+      301,
+      83,
+      37,
+      51,
+      257,
+      42,
+      293,
+      61,
+      224
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.032,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "lexical",
+     "categorie": "préavis",
+     "attendus": [
+      43
+     ],
+     "top10": [
+      43,
+      44,
+      51,
+      13,
+      47,
+      34,
+      45,
+      80,
+      97,
+      48
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q07",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      44
+     ],
+     "top10": [
+      44,
+      13,
+      97,
+      43,
+      48,
+      51,
+      47,
+      82,
+      45,
+      80
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "multi",
+     "categorie": "préavis",
+     "attendus": [
+      48,
+      49
+     ],
+     "top10": [
+      49,
+      50,
+      48,
+      13,
+      45,
+      158,
+      271,
+      47,
+      255,
+      189
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      51
+     ],
+     "top10": [
+      255,
+      51,
+      43,
+      13,
+      78,
+      82,
+      47,
+      158,
+      97,
+      268
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0328,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      13
+     ],
+     "top10": [
+      13,
+      14,
+      82,
+      48,
+      327,
+      47,
+      45,
+      49,
+      43,
+      502
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      52
+     ],
+     "top10": [
+      53,
+      52,
+      251,
+      252,
+      60,
+      351,
+      350,
+      59,
+      57,
+      70
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0328,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      351,
+      350,
+      353,
+      382,
+      253,
+      57,
+      251,
+      352,
+      52
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      55,
+      56,
+      351,
+      53,
+      57,
+      52,
+      382,
+      253,
+      258,
+      301
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0323,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      58
+     ],
+     "top10": [
+      58,
+      435,
+      458,
+      85,
+      436,
+      434,
+      264,
+      301,
+      53,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      59,
+      70,
+      82,
+      33,
+      61,
+      56,
+      52,
+      301,
+      42
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      40,
+      293,
+      271,
+      37,
+      274,
+      13,
+      276,
+      49,
+      272
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "lexical",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      201,
+      349,
+      367,
+      238,
+      200,
+      199,
+      190,
+      172,
+      185
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      199,
+      201,
+      197,
+      202,
+      198,
+      203,
+      200,
+      196,
+      184,
+      349
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      197,
+      200,
+      199,
+      210,
+      216,
+      227,
+      205,
+      215,
+      206
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      205
+     ],
+     "top10": [
+      215,
+      205,
+      206,
+      213,
+      216,
+      214,
+      210,
+      211,
+      212,
+      208
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q21",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      238,
+      231,
+      269,
+      251,
+      253,
+      252,
+      240,
+      235,
+      244,
+      232
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q22",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      231,
+      251,
+      253,
+      264,
+      240,
+      234,
+      245,
+      244,
+      249,
+      269
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q23",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      232
+     ],
+     "top10": [
+      232,
+      234,
+      259,
+      235,
+      240,
+      245,
+      251,
+      254,
+      261,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q24",
+     "type": "lexical",
+     "categorie": "congés",
+     "attendus": [
+      152
+     ],
+     "top10": [
+      152,
+      156,
+      154,
+      232,
+      240,
+      269,
+      238,
+      235,
+      234,
+      254
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.032,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q25",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      269
+     ],
+     "top10": [
+      269,
+      270,
+      274,
+      156,
+      276,
+      240,
+      278,
+      232,
+      235,
+      231
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q26",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      274
+     ],
+     "top10": [
+      274,
+      276,
+      271,
+      272,
+      277,
+      275,
+      419,
+      50,
+      49,
+      227
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      162,
+      156,
+      586,
+      147,
+      143,
+      145,
+      526,
+      527,
+      161,
+      176
+     ],
+     "mrr@10": 0.2,
+     "top_score": 0.0318,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q28",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      172
+     ],
+     "top10": [
+      172,
+      174,
+      177,
+      175,
+      176,
+      173,
+      199,
+      145,
+      201,
+      178
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "lexical",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      179
+     ],
+     "top10": [
+      179,
+      180,
+      183,
+      147,
+      181,
+      145,
+      526,
+      143,
+      176,
+      172
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q30",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      145
+     ],
+     "top10": [
+      145,
+      492,
+      162,
+      147,
+      13,
+      172,
+      149,
+      191,
+      76,
+      214
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "categorie": "syndicats",
+     "attendus": [
+      414,
+      415
+     ],
+     "top10": [
+      414,
+      398,
+      410,
+      420,
+      396,
+      421,
+      418,
+      426,
+      403,
+      416
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "q32",
+     "type": "lexical",
+     "categorie": "syndicats",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      450,
+      473,
+      430,
+      434,
+      470,
+      448,
+      437,
+      423,
+      465
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q33",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      416
+     ],
+     "top10": [
+      416,
+      439,
+      512,
+      513,
+      413,
+      362,
+      403,
+      417,
+      398,
+      402
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0328,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q34",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      430
+     ],
+     "top10": [
+      437,
+      451,
+      447,
+      434,
+      450,
+      448,
+      458,
+      452,
+      446,
+      462
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0315,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q35",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      533
+     ],
+     "top10": [
+      172,
+      175,
+      176,
+      178,
+      173,
+      533,
+      530,
+      174,
+      192,
+      145
+     ],
+     "mrr@10": 0.16666666666666666,
+     "top_score": 0.031,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q36",
+     "type": "lexical",
+     "categorie": "inspection du travail",
+     "attendus": [
+      540
+     ],
+     "top10": [
+      540,
+      542,
+      541,
+      536,
+      300,
+      342,
+      341,
+      281,
+      325,
+      337
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.0325,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q37",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      532
+     ],
+     "top10": [
+      552,
+      551,
+      556,
+      532,
+      561,
+      558,
+      553,
+      567,
+      41,
+      560
+     ],
+     "mrr@10": 0.25,
+     "top_score": 0.0328,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q38",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      496
+     ],
+     "top10": [
+      497,
+      496,
+      499,
+      498,
+      319,
+      176,
+      196,
+      185,
+      507,
+      510
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.032,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q39",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      498,
+      496,
+      347,
+      495,
+      497,
+      502,
+      196,
+      192,
+      506,
+      503
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.0299,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q40",
+     "type": "lexical",
+     "categorie": "travail temporaire",
+     "attendus": [
+      502
+     ],
+     "top10": [
+      14,
+      13,
+      502,
+      52,
+      82,
+      49,
+      80,
+      501,
+      499,
+      154
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.0325,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [
+    {
+     "id": "h01",
+     "categorie": "droit pénal",
+     "top5": [
+      151,
+      278,
+      546,
+      300,
+      268
+     ],
+     "top_score": 0.0285
+    },
+    {
+     "id": "h02",
+     "categorie": "droit pénal",
+     "top5": [
+      438,
+      299,
+      429,
+      17,
+      119
+     ],
+     "top_score": 0.0295
+    },
+    {
+     "id": "h03",
+     "categorie": "droit pénal",
+     "top5": [
+      37,
+      12,
+      150,
+      542,
+      300
+     ],
+     "top_score": 0.0308
+    },
+    {
+     "id": "h04",
+     "categorie": "fiscalité",
+     "top5": [
+      493,
+      203,
+      201,
+      387,
+      520
+     ],
+     "top_score": 0.0291
+    },
+    {
+     "id": "h05",
+     "categorie": "fiscalité",
+     "top5": [
+      387,
+      358,
+      201,
+      350,
+      386
+     ],
+     "top_score": 0.0315
+    },
+    {
+     "id": "h06",
+     "categorie": "fiscalité",
+     "top5": [
+      1,
+      387,
+      428,
+      493,
+      427
+     ],
+     "top_score": 0.0302
+    },
+    {
+     "id": "h07",
+     "categorie": "droit de la famille",
+     "top5": [
+      143,
+      191,
+      527,
+      147,
+      526
+     ],
+     "top_score": 0.0297
+    },
+    {
+     "id": "h08",
+     "categorie": "droit de la famille",
+     "top5": [
+      29,
+      98,
+      52,
+      116,
+      581
+     ],
+     "top_score": 0.0289
+    }
+   ],
+   "secondes": 3.0,
+   "secondes_par_requete": 0.06
+  },
+  "dense+bm25+rerank": {
+   "config": {
+    "use_dense": true,
+    "use_bm25": true,
+    "use_rerank": true,
+    "k_dense": 50,
+    "k_bm25": 50,
+    "rrf_k": 60,
+    "w_dense": 1.0,
+    "w_bm25": 1.0,
+    "k_rerank": 30,
+    "rerank_max_length": 512,
+    "rerank_batch_size": 16,
+    "top_k": 10,
+    "dedup_articles": true
+   },
+   "global": {
+    "recall@1": 0.825,
+    "recall@5": 0.9375,
+    "recall@10": 0.9625,
+    "mrr@10": 0.8994,
+    "n": 40
+   },
+   "par_type": {
+    "lexical": {
+     "recall@1": 0.8333,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.9167,
+     "n": 12
+    },
+    "multi": {
+     "recall@1": 0.5,
+     "recall@5": 0.75,
+     "recall@10": 0.75,
+     "mrr@10": 1.0,
+     "n": 2
+    },
+    "semantique": {
+     "recall@1": 0.8462,
+     "recall@5": 0.9231,
+     "recall@10": 0.9615,
+     "mrr@10": 0.8837,
+     "n": 26
+    }
+   },
+   "questions": [
+    {
+     "id": "q01",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      14
+     ],
+     "top10": [
+      14,
+      502,
+      13,
+      80,
+      501,
+      327,
+      82,
+      500,
+      17,
+      481
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.8169,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q02",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      16
+     ],
+     "top10": [
+      16,
+      83,
+      17,
+      19,
+      42,
+      33,
+      34,
+      32,
+      46,
+      52
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9824,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q03",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      17
+     ],
+     "top10": [
+      17,
+      190,
+      138,
+      136,
+      187,
+      135,
+      500,
+      514,
+      19,
+      209
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.8223,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q04",
+     "type": "lexical",
+     "categorie": "contrat de travail",
+     "attendus": [
+      15
+     ],
+     "top10": [
+      15,
+      74,
+      80,
+      415,
+      104,
+      18,
+      16,
+      86,
+      17,
+      24
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9985,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q05",
+     "type": "semantique",
+     "categorie": "contrat de travail",
+     "attendus": [
+      33
+     ],
+     "top10": [
+      33,
+      51,
+      301,
+      83,
+      37,
+      13,
+      544,
+      61,
+      222,
+      226
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.7529,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q06",
+     "type": "lexical",
+     "categorie": "préavis",
+     "attendus": [
+      43
+     ],
+     "top10": [
+      43,
+      44,
+      502,
+      45,
+      13,
+      80,
+      51,
+      47,
+      34,
+      48
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9082,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q07",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      44
+     ],
+     "top10": [
+      44,
+      13,
+      97,
+      43,
+      45,
+      47,
+      50,
+      49,
+      48,
+      51
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9409,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q08",
+     "type": "multi",
+     "categorie": "préavis",
+     "attendus": [
+      48,
+      49
+     ],
+     "top10": [
+      49,
+      50,
+      48,
+      271,
+      272,
+      43,
+      274,
+      157,
+      13,
+      277
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9399,
+     "recall@1": 0.5,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q09",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      51
+     ],
+     "top10": [
+      51,
+      255,
+      13,
+      78,
+      157,
+      43,
+      82,
+      158,
+      132,
+      293
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.7124,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q10",
+     "type": "semantique",
+     "categorie": "préavis",
+     "attendus": [
+      13
+     ],
+     "top10": [
+      13,
+      14,
+      80,
+      82,
+      502,
+      43,
+      327,
+      47,
+      255,
+      45
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9966,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q11",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      52
+     ],
+     "top10": [
+      53,
+      52,
+      354,
+      55,
+      351,
+      350,
+      57,
+      60,
+      59,
+      71
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.8623,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q12",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      53
+     ],
+     "top10": [
+      53,
+      350,
+      353,
+      57,
+      351,
+      365,
+      56,
+      55,
+      184,
+      52
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9849,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q13",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      55
+     ],
+     "top10": [
+      55,
+      53,
+      351,
+      57,
+      56,
+      52,
+      54,
+      382,
+      239,
+      301
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9912,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q14",
+     "type": "semantique",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      58
+     ],
+     "top10": [
+      58,
+      458,
+      435,
+      57,
+      436,
+      53,
+      434,
+      52,
+      60,
+      70
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9399,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q15",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      41
+     ],
+     "top10": [
+      41,
+      59,
+      70,
+      82,
+      40,
+      61,
+      293,
+      33,
+      39,
+      301
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9897,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q16",
+     "type": "lexical",
+     "categorie": "indemnité de licenciement",
+     "attendus": [
+      39
+     ],
+     "top10": [
+      39,
+      271,
+      43,
+      272,
+      49,
+      13,
+      37,
+      274,
+      40,
+      293
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.981,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q17",
+     "type": "lexical",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      184
+     ],
+     "top10": [
+      184,
+      349,
+      201,
+      367,
+      238,
+      172,
+      347,
+      177,
+      185,
+      190
+     ],
+     "mrr@10": 1.0,
+     "top_score": 1.0,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q18",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      203,
+      353,
+      199,
+      200,
+      197,
+      202,
+      198,
+      196,
+      184
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.5503,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q19",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      201
+     ],
+     "top10": [
+      201,
+      197,
+      200,
+      227,
+      213,
+      203,
+      205,
+      206,
+      230,
+      216
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9976,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q20",
+     "type": "semantique",
+     "categorie": "durée légale du travail",
+     "attendus": [
+      205
+     ],
+     "top10": [
+      205,
+      215,
+      214,
+      216,
+      206,
+      213,
+      212,
+      227,
+      207,
+      210
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9351,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q21",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      238,
+      231,
+      252,
+      269,
+      240,
+      232,
+      253,
+      251,
+      235,
+      239
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.9546,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q22",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      231
+     ],
+     "top10": [
+      231,
+      253,
+      240,
+      251,
+      232,
+      234,
+      249,
+      252,
+      269,
+      264
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.3833,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q23",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      232
+     ],
+     "top10": [
+      232,
+      234,
+      235,
+      245,
+      259,
+      231,
+      240,
+      239,
+      244,
+      253
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.7822,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q24",
+     "type": "lexical",
+     "categorie": "congés",
+     "attendus": [
+      152
+     ],
+     "top10": [
+      152,
+      154,
+      156,
+      269,
+      270,
+      232,
+      231,
+      238,
+      240,
+      235
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9009,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q25",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      269
+     ],
+     "top10": [
+      269,
+      270,
+      156,
+      276,
+      274,
+      232,
+      238,
+      240,
+      231,
+      252
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9858,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q26",
+     "type": "semantique",
+     "categorie": "congés",
+     "attendus": [
+      274
+     ],
+     "top10": [
+      274,
+      276,
+      49,
+      271,
+      272,
+      278,
+      50,
+      419,
+      275,
+      240
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9741,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q27",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      143
+     ],
+     "top10": [
+      143,
+      145,
+      180,
+      181,
+      147,
+      162,
+      191,
+      176,
+      156,
+      177
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.243,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q28",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      172
+     ],
+     "top10": [
+      172,
+      174,
+      176,
+      191,
+      177,
+      143,
+      199,
+      145,
+      197,
+      173
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.6899,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q29",
+     "type": "lexical",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      179
+     ],
+     "top10": [
+      179,
+      180,
+      181,
+      183,
+      145,
+      147,
+      143,
+      177,
+      176,
+      172
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9961,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q30",
+     "type": "semantique",
+     "categorie": "travail des mineurs",
+     "attendus": [
+      145
+     ],
+     "top10": [
+      145,
+      147,
+      492,
+      146,
+      149,
+      148,
+      143,
+      274,
+      586,
+      180
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.6484,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q31",
+     "type": "multi",
+     "categorie": "syndicats",
+     "attendus": [
+      414,
+      415
+     ],
+     "top10": [
+      414,
+      398,
+      408,
+      396,
+      426,
+      416,
+      410,
+      397,
+      403,
+      411
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9487,
+     "recall@1": 0.5,
+     "recall@5": 0.5,
+     "recall@10": 0.5
+    },
+    {
+     "id": "q32",
+     "type": "lexical",
+     "categorie": "syndicats",
+     "attendus": [
+      425
+     ],
+     "top10": [
+      425,
+      470,
+      430,
+      448,
+      423,
+      437,
+      434,
+      473,
+      450,
+      465
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.999,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q33",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      416
+     ],
+     "top10": [
+      416,
+      439,
+      427,
+      417,
+      398,
+      492,
+      397,
+      470,
+      413,
+      418
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9883,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q34",
+     "type": "semantique",
+     "categorie": "syndicats",
+     "attendus": [
+      430
+     ],
+     "top10": [
+      438,
+      447,
+      437,
+      451,
+      66,
+      450,
+      434,
+      448,
+      435,
+      440
+     ],
+     "mrr@10": 0.0,
+     "top_score": 0.7124,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 0.0
+    },
+    {
+     "id": "q35",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      533
+     ],
+     "top10": [
+      533,
+      178,
+      176,
+      173,
+      175,
+      369,
+      534,
+      530,
+      540,
+      543
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9512,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q36",
+     "type": "lexical",
+     "categorie": "inspection du travail",
+     "attendus": [
+      540
+     ],
+     "top10": [
+      540,
+      542,
+      341,
+      300,
+      342,
+      298,
+      541,
+      281,
+      536,
+      306
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9927,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q37",
+     "type": "semantique",
+     "categorie": "inspection du travail",
+     "attendus": [
+      532
+     ],
+     "top10": [
+      532,
+      551,
+      552,
+      556,
+      555,
+      553,
+      564,
+      41,
+      554,
+      561
+     ],
+     "mrr@10": 1.0,
+     "top_score": 0.9897,
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q38",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      496
+     ],
+     "top10": [
+      499,
+      497,
+      496,
+      498,
+      504,
+      508,
+      495,
+      502,
+      501,
+      500
+     ],
+     "mrr@10": 0.3333333333333333,
+     "top_score": 0.894,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q39",
+     "type": "semantique",
+     "categorie": "travail temporaire",
+     "attendus": [
+      500
+     ],
+     "top10": [
+      498,
+      496,
+      190,
+      502,
+      508,
+      212,
+      500,
+      347,
+      506,
+      456
+     ],
+     "mrr@10": 0.14285714285714285,
+     "top_score": 0.0321,
+     "recall@1": 0.0,
+     "recall@5": 0.0,
+     "recall@10": 1.0
+    },
+    {
+     "id": "q40",
+     "type": "lexical",
+     "categorie": "travail temporaire",
+     "attendus": [
+      502
+     ],
+     "top10": [
+      14,
+      502,
+      80,
+      13,
+      17,
+      501,
+      500,
+      499,
+      82,
+      327
+     ],
+     "mrr@10": 0.5,
+     "top_score": 0.7529,
+     "recall@1": 0.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0
+    }
+   ],
+   "hors_perimetre": [
+    {
+     "id": "h01",
+     "categorie": "droit pénal",
+     "top5": [
+      12,
+      300,
+      151,
+      531,
+      278
+     ],
+     "top_score": 0.0029
+    },
+    {
+     "id": "h02",
+     "categorie": "droit pénal",
+     "top5": [
+      395,
+      416,
+      299,
+      12,
+      429
+     ],
+     "top_score": 0.0017
+    },
+    {
+     "id": "h03",
+     "categorie": "droit pénal",
+     "top5": [
+      39,
+      12,
+      150,
+      37,
+      300
+     ],
+     "top_score": 0.0072
+    },
+    {
+     "id": "h04",
+     "categorie": "fiscalité",
+     "top5": [
+      375,
+      348,
+      515,
+      494,
+      201
+     ],
+     "top_score": 0.0002
+    },
+    {
+     "id": "h05",
+     "categorie": "fiscalité",
+     "top5": [
+      387,
+      350,
+      4,
+      201,
+      389
+     ],
+     "top_score": 0.0114
+    },
+    {
+     "id": "h06",
+     "categorie": "fiscalité",
+     "top5": [
+      1,
+      387,
+      4,
+      76,
+      416
+     ],
+     "top_score": 0.0003
+    },
+    {
+     "id": "h07",
+     "categorie": "droit de la famille",
+     "top5": [
+      274,
+      145,
+      147,
+      191,
+      143
+     ],
+     "top_score": 0.0031
+    },
+    {
+     "id": "h08",
+     "categorie": "droit de la famille",
+     "top5": [
+      98,
+      581,
+      563,
+      97,
+      41
+     ],
+     "top_score": 0.0011
+    }
+   ],
+   "secondes": 853.3,
+   "secondes_par_requete": 17.78
+  }
+ },
+ "meta": {
+  "date_utc": "2026-12-09T18:37:20+00:00",
+  "questions_file": "data\\eval\\questions.json",
+  "n_in": 40,
+  "n_out": 8,
+  "index_manifest": {
+   "seed": 42,
+   "articles_sha256": "20b77c95d541bd6cd25ecabf0a391b8dc083e806e583f62a7423c24bb64adf7a",
+   "n_articles": 589,
+   "n_chunks": 604,
+   "chunks_sha256": "10f39eebf16896de88fc722cc0a6c9eb2c9da78e7ff6432ad107c21586ebca25",
+   "max_chunk_chars": 1500,
+   "articles_split": [
+    67,
+    79,
+    105,
+    335,
+    361,
+    375,
+    450,
+    462,
+    522,
+    524,
+    533,
+    586
+   ],
+   "bm25": {
+    "impl": "rank_bm25.BM25Okapi",
+    "k1": 1.5,
+    "b": 0.75,
+    "stem": true
+   },
+   "python": "3.10.0",
+   "dense": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "dim": 1024,
+    "normalized": true,
+    "hnsw": {
+     "hnsw:space": "cosine",
+     "hnsw:construction_ef": 200,
+     "hnsw:search_ef": 200,
+     "hnsw:M": 32,
+     "hnsw:num_threads": 1
+    },
+    "max_seq_length": 1024,
+    "device": "cuda",
+    "dtype": "float16",
+    "encode_seconds": 200.1,
+    "chroma_count": 604,
+    "versions": {
+     "chromadb": "0.5.23",
+     "torch": "2.5.1+cu121",
+     "sentence_transformers": "3.3.1"
+    }
+   }
+  },
+  "reranker": {
+   "model": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+  },
+  "python": "3.10.0",
+  "torch": "2.5.1+cu121",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti",
+  "note": "retrieval déterministe : HNSW search_ef=200 ≈ recherche exacte, tri stable"
+ }
+}
